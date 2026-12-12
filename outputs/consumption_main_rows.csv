@@ -1,0 +1,43 @@
+name,main_set_actives,single_active_row,2022-23,2023-24,2024-25,2025-26,2021-22
+Abamectin,abamectin,True,14.001,8.0,5.001,12.963000000000001,
+Azoxystrobin + Mancozeb,mancozeb,False,,0.008,0.053,0.028,
+Beta Cyfluthrin,beta-cyfluthrin,True,7.265,9.344000000000001,11.731000000000002,13.565000000000001,248.0
+Beta Cyfluthrin + Imidacloprid,beta-cyfluthrin,False,0.003,0.01,0.123,6.049,0.004
+Bromadiolone,bromadiolone,True,26.677999999999997,54.059619999999995,29.003,22.003999999999998,25.663999999999998
+Captafol/Difolaton,captafol,True,26.05,25.6,0.0,27.9,24.5
+Carbendazim,carbendazim,True,663.687,683.9172,643.453,795.681,536.893
+Carbendazim + Hexaconazole,carbendazim,False,,0.001,0.0,0.0,
+Carbendazim+Mancozeb,carbendazim; mancozeb,False,62.342,50.663,38.482,51.935,29.736
+Carbofuran,carbofuran,True,173.647,207.227,253.716,239.333,178.237
+Carbosulfan,carbosulfan,True,24.701,24.902,36.74,29.714,26.287
+Chlorpyriphos,chlorpyrifos,True,1368.584,1416.2192,1515.556,814.024,1050.055
+Chlorpyriphos + AlphaCypermethrin,chlorpyrifos,False,0.001,,0.0,0.0,
+Chlorpyriphos + Bifenthrin,chlorpyrifos,False,0.005,0.012,0.0,0.02,0.008
+Chlorpyriphos + Cypermethrin,chlorpyrifos,False,29.865,29.554000000000002,32.32899999999999,39.103,73.985
+Copper Sulphate + Mancozeb,mancozeb,False,,,0.0,0.0,0.416
+Cyfluthrin,cyfluthrin,True,3.0,5.01,0.0,0.0,
+Deltamethrin+Triazophos,triazophos,False,,,0.0,0.0,
+Diclorvos,dichlorvos,True,240.235,240.59900000000002,0.0,240.0,1.0190000000000001
+Dimethomorph,dimethomorph,True,1.143,1.015,2.979,2.9699999999999998,
+Diuron,diuron,True,50.907,31.249,25.84,36.329,5.9830000000000005
+Edifenphos,edifenphos,True,,,0.0,4.0,
+Epoxyconazole,epoxiconazole,True,5.0,5.0,5.0,0.0,
+Flubendiamide + Thiaocloprid,thiacloprid,False,,,0.0,0.02,
+Flusilazole,flusilazole,True,1.0,1.0,2.0,2.0,5.632
+Flusilazole + Carbendazim,carbendazim; flusilazole,False,,,0.0,0.0,7.0
+Fluxapyroxad + Epoxiconazole,epoxiconazole,False,,,0.0,0.0,5.0
+Glufosinate-Ammonium,glufosinate-ammonium,True,1.0,1.0,2.45,1.0,
+Halosulfuron Methyl,halosulfuron-methyl,True,16.025,16.0,19.0,23.005,16.0
+Mancozeb,mancozeb,True,953.6220000000001,845.125,739.351,897.1270000000001,2200.531
+Mancozeb+Carbendazim,carbendazim; mancozeb,False,,,0.0,0.0,320.996
+Mancozeb+Metalaxyl,mancozeb,False,34.202,14.04,3.639,12.283,20.282999999999998
+Metalaxyl+Carbendazim,carbendazim,False,,,0.0,0.0,
+Metalaxyl+Mancozeb,mancozeb,False,,6.6758,0.0,0.0,
+Methyl bromide,methyl bromide,True,87.525,78.676,66.08,49.08,88.496
+Monocrotophos,monocrotophos,True,406.89599999999996,350.053,119.0,119.0,385.07300000000004
+Oxydemeton methyl,oxydemeton-methyl,True,25.060000000000002,17.0,2.0,2.0,21.0
+Propatamphos,propetamphos,True,2.0,2.0,0.0,0.0,
+Propiconazole,propiconazole,True,112.395,121.231,149.622,148.872,113.13
+Propiconazole + Difenoconazole,propiconazole,False,,,0.0,0.005,6.368
+Thiacloprid,thiacloprid,True,18.0,18.0,23.0,23.053,19.986
+Zinc Phosphide,zinc phosphide,True,129.062,130.702,121.82100000000001,155.183,79.186

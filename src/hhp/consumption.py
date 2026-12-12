@@ -52,3 +52,13 @@ def share(table, hhp_keys, synonyms, overrides=None):
 def headline(df):
     """The 2021-22 to 2024-25 rows; 2025-26 (provisional) is shown apart."""
     return df[df["year"].isin(HEADLINE_YEARS) & ~df["provisional"]].reset_index(drop=True)
+
+
+def share_sets(table, sets, synonyms, overrides=None):
+    """`share` for several named sets of active keys; one row per set and year, with a `set` column."""
+    parts = []
+    for name, keys in sets.items():
+        df = share(table, keys, synonyms, overrides)
+        df.insert(0, "set", name)
+        parts.append(df)
+    return pd.concat(parts, ignore_index=True)
