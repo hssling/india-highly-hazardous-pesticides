@@ -1,0 +1,61 @@
+convention,annex,substance,cas,entry_type,source_id,locator
+stockholm,Annex A,Aldrin,309-00-2,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Chlordane,57-74-9,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Chlordecone,143-50-0,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Chlorpyrifos,2921-88-2,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Dicofol,115-32-2,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Dieldrin,60-57-1,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Endrin,72-20-8,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Heptachlor,76-44-8,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Hexachlorobenzene (HCB),118-74-1,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Alpha hexachlorocyclohexane,319-84-6,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Beta hexachlorocyclohexane,319-85-7,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Lindane,58-89-9,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Methoxychlor,72-43-5,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Mirex,2385-85-5,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Pentachlorobenzene,608-93-5,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Pentachlorophenol and its salts and esters,87-86-5,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Technical endosulfan and its related isomers,115-29-7,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex A,Toxaphene,8001-35-2,chemical,stockholm_annexes,"listing of POPs, Annex A"
+stockholm,Annex B,DDT,50-29-3,chemical,stockholm_annexes,"listing of POPs, Annex B"
+rotterdam,Annex III,"2,4,5-T and its salts and esters",93-76-5,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Alachlor,15972-60-8,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Aldicarb,116-06-3,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Aldrin,309-00-2,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Azinphos-methyl,86-50-0,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Binapacryl,485-31-4,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Captafol,2425-06-1,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Carbofuran,1563-66-2,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Carbosulfan,55285-14-8,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Chlordane,57-74-9,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Chlordimeform,6164-98-3,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Chlorobenzilate,510-15-6,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,DDT,50-29-3,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Dieldrin,60-57-1,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Dinitro-ortho-cresol (DNOC) and its salts,534-52-1,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Dinoseb and its salts and esters,88-85-7,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,"1,2-dibromoethane (EDB)",106-93-4,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Endosulfan,115-29-7,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Ethylene dichloride,107-06-2,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Ethylene oxide,75-21-8,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Fluoroacetamide,640-19-7,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,HCH (mixed isomers),608-73-1,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Heptachlor,76-44-8,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Hexachlorobenzene,118-74-1,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Lindane,58-89-9,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,"Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds and alkyloxyalkyl and aryl mercury compounds",,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Methamidophos,10265-92-6,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Monocrotophos,6923-22-4,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Parathion,56-38-2,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Pentachlorophenol and its salts and esters,87-86-5,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Phorate,298-02-2,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Terbufos,13071-79-9,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Toxaphene,8001-35-2,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Trichlorfon,52-68-6,chemical,rotterdam_annex3,PDF pp.31-32; category Pesticide
+rotterdam,Annex III,Benomyl (dustable powder formulation with carbofuran and thiram),17804-35-2,formulation,rotterdam_annex3,PDF pp.32-33; severely hazardous pesticide formulation
+rotterdam,Annex III,Carbofuran (dustable powder formulation with benomyl and thiram),1563-66-2,formulation,rotterdam_annex3,PDF pp.32-33; severely hazardous pesticide formulation
+rotterdam,Annex III,Thiram (dustable powder formulation with benomyl and carbofuran),137-26-8,formulation,rotterdam_annex3,PDF pp.32-33; severely hazardous pesticide formulation
+rotterdam,Annex III,Fenthion (ultra-low-volume formulations at or above 640 g active ingredient/L),55-38-9,formulation,rotterdam_annex3,PDF pp.32-33; severely hazardous pesticide formulation
+rotterdam,Annex III,"Phosphamidon (soluble liquid formulations exceeding 1,000 g active ingredient/L)",13171-21-6,formulation,rotterdam_annex3,PDF pp.32-33; severely hazardous pesticide formulation
+rotterdam,Annex III,Methyl-parathion (emulsifiable concentrates at or above 19.5% and dusts at or above 1.5%),298-00-0,formulation,rotterdam_annex3,PDF pp.32-33; severely hazardous pesticide formulation
+montreal,Annex E Group I,Methyl bromide,74-83-9,chemical,montreal_controlled,PDF p.52
