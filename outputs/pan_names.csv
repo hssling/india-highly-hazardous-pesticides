@@ -1,0 +1,350 @@
+row,cas,name,page
+1,94-75-7,"2,4-D",26
+2,71751-41-2,Abamectin,26
+3,30560-19-1,Acephate,26
+4,34256-82-1,Acetochlor,26
+5,135158-54-2,Acibenzolar-S-methyl,26
+6,62476-59-9,"Acifluorfen, sodium",26
+7,101007-06-1,Acrinathrin,26
+8,107-02-8,Acrolein,26
+9,15972-60-8,Alachlor,26
+10,83130-01-2,Alanycarb,26
+11,116-06-3,Aldicarb,26
+12,319-84-6,alpha-BHC; alpha-HCH,26
+13,96-24-2,Alpha-chlorohydrin,26
+14,20859-73-8,Aluminum phosphide,26
+15,348635-87-0,Amisulbrom,26
+16,61-82-5,Amitrole,26
+17,90640-80-5,Anthracene oil,27
+18,84-65-1,Anthraquinone,27
+20,3337-71-1,Asulam,27
+21,68049-83-2,Azafenidin,27
+22,35575-96-3,Azamethiphos,27
+23,2642-71-9,Azinphos-ethyl,27
+24,86-50-0,Azinphos-methyl,27
+25,41083-11-8,Azocyclotin,27
+26,22781-23-3,Bendiocarb,27
+27,82560-54-1,Benfuracarb,27
+28,17804-35-2,Benomyl,27
+29,741-58-2,Bensulide,27
+30,177406-68-7,Benthiavalicarb-,27
+31,1820573-27-0,Beta-cyfluthrin,27
+32,319-85-7,beta-HCH; beta-BCH,27
+33,82657-04-3,Bifenthrin,28
+34,28434-01-7,Bioresmethrin,28
+35,92-52-4,Biphenyl; Diphenyl,28
+36,2079-00-7,Blasticidin-S,28
+38,10043-35-3,Boric acid,28
+39,56073-10-0,Brodifacoum,28
+40,1207727-04-5,Broflanilide,28
+41,28772-56-7,Bromadiolone,28
+42,63333-35-7,Bromethalin,28
+43,4824-78-6,Bromophos-ethyl,28
+44,1689-84-5,Bromoxynil,28
+45,3861-41-4,Bromoxynil butyrate,28
+46,56634-95-8,Bromoxynil heptanoate,28
+47,1689-99-2,Bromoxynil octanoate,28
+48,2961-68-4,Bromoxynil-potassium,28
+49,69327-76-0,Buprofezin,28
+50,23184-66-9,Butachlor,29
+51,34681-10-2,Butocarboxim,29
+52,34681-23-7,Butoxycarboxim,29
+53,95465-99-9,Cadusafos,29
+54,592-01-8,Calcium cyanide,29
+55,1305-99-3,Calcium phosphide,29
+56,2425-06-1,Captafol,29
+57,133-06-2,Captan,29
+58,63-25-2,Carbaryl,29
+59,10605-21-7,Carbendazim,29
+60,16118-49-3,Carbetamide,29
+61,1563-66-2,Carbofuran,29
+62,55285-14-8,Carbosulfan,29
+63,2439-01-2,Chinomethionat;,29
+64,500008-45-7,Chlorantraniliprole,29
+65,57-74-9,Chlordane,29
+66,54593-83-8,Chlorethoxyphos,29
+67,122453-73-0,Chlorfenapyr,30
+68,470-90-6,Chlorfenvinphos,30
+69,71422-67-8,Chlorfluazuron,30
+70,10049-04-4,Chlorine dioxide,30
+71,24934-91-6,Chlormephos,30
+72,67-66-3,Chloroform,30
+73,3691-35-8,Chlorophacinone,30
+74,120-32-1,Chlorophene; 2-benzyl-,30
+75,76-06-2,Chloropicrin,30
+76,1897-45-6,Chlorothalonil,30
+77,15545-48-9,Chlorotoluron,30
+78,101-21-3,Chlorpropham,30
+79,2921-88-2,Chlorpyrifos,30
+80,5598-13-0,Chlorpyrifos-methyl,30
+81,67-97-0,Cholecalciferol,30
+82,38083-17-9,Climbazole,30
+83,210880-92-5,Clothianidin,30
+84,20427-59-2,Copper (II) hydroxide,31
+85,56-72-4,Coumaphos,31
+86,5836-29-3,Coumatetralyl,31
+87,8001-58-9,Creosote,31
+88,420-04-2,Cyanamide,31
+89,21725-46-2,Cyanazine,31
+90,68359-37-5,Cyfluthrin,31
+91,68085-85-8,Cyhalothrin,31
+92,76703-62-3,"Cyhalothrin, gamma",31
+93,13121-70-5,Cyhexatin,31
+94,57966-95-7,Cymoxanil,31
+95,52315-07-8,Cypermethrin,31
+96,67375-30-8,"Cypermethrin, alpha",31
+98,94361-06-5,Cyproconazole,31
+99,121552-61-2,Cyprodinil,31
+100,1596-84-5,Daminozide,31
+101,50-29-3,DDT,32
+102,52918-63-5,Deltamethrin,32
+103,8022-00-2,Demeton-methyl,32
+104,919-86-8,Demeton-S-methyl,32
+105,80060-09-9,Diafenthiuron,32
+106,333-41-5,Diazinon,32
+107,1194-65-6,Dichlobenil,32
+108,120-36-5,Dichlorprop,32
+109,62-73-7,Dichlorvos; DDVP,32
+110,51338-27-3,Diclofop-methyl,32
+111,115-32-2,Dicofol,32
+112,141-66-2,Dicrotophos,32
+113,56073-07-5,Difenacoum,32
+114,104653-34-1,Difethialone,32
+115,60-51-5,Dimethoate,32
+116,110488-70-5,Dimethomorph,32
+117,149961-52-4,Dimoxystrobin,33
+118,39300-45-3,Dinocap,33
+119,165252-70-0,Dinotefuran,33
+120,1420-07-1,Dinoterb,33
+121,82-66-6,Diphacinone,33
+122,85-00-7,Diquat dibromide,33
+123,4032-26-2,Diquat dichloride,33
+124,298-04-4,Disulfoton,33
+125,330-54-1,Diuron,33
+127,2439-10-3,Dodine,33
+128,297-99-4,E-Phosphamidon,33
+129,17109-49-8,Edifenphos,33
+130,155569-91-8,Emamectin benzoate,33
+131,115-29-7,Endosulfan,33
+132,106-89-8,Epichlorohydrin,33
+133,2104-64-5,EPN,33
+134,133855-98-8,Epoxiconazole,34
+135,50-14-6,Ergocalciferol,34
+136,66230-04-4,Esfenvalerate,34
+137,29973-13-5,Ethiofencarb,34
+138,563-12-2,Ethion,34
+139,181587-01-9,Ethiprole,34
+140,23947-60-6,Ethirimol,34
+141,13194-48-4,Ethoprophos; Ethoprop,34
+142,106-93-4,Ethylene dibromide;,34
+143,107-06-2,Ethylene dichloride;,34
+144,75-21-8,Ethylene oxide,34
+145,96-45-7,Ethylene thiourea,34
+146,80844-07-1,Etofenprox;,34
+147,52-85-7,Famphur,34
+148,22224-92-6,Fenamiphos,34
+149,120928-09-8,Fenazaquin,34
+150,114369-43-6,Fenbuconazole,35
+151,13356-08-6,Fenbutatin-oxide,35
+152,103112-35-2,Fenchlorazole-ethyl,35
+153,126833-17-8,Fenhexamid,35
+154,122-14-5,Fenitrothion,35
+155,113158-40-0,Fenoxaprop-P,35
+156,72490-01-8,Fenoxycarb,35
+157,39515-41-8,Fenpropathrin,35
+158,134098-61-6,Fenpyroximate,35
+159,55-38-9,Fenthion / Fenthion >,35
+160,900-95-8,Fentin acetate;,35
+161,900-95-8,Fentin hydroxide;,35
+162,51630-58-1,Fenvalerate,35
+163,14484-64-1,Ferbam,35
+164,120068-37-3,Fipronil,35
+165,90035-08-8,Flocoumafen,35
+166,69806-50-4,Fluazifop-butyl,36
+167,79622-59-6,Fluazinam,36
+168,174514-07-9,Fluazolate,36
+169,272451-65-7,Flubendiamide,36
+170,70124-77-5,Flucythrinate,36
+171,131341-86-1,Fludioxonil,36
+172,142459-58-3,Flufenacet,36
+173,101463-69-8,Flufenoxuron,36
+174,62924-70-3,Flumetralin,36
+175,640-19-7,Fluoroacetamide,36
+176,951659-40-8,Flupyradifurone,36
+177,85509-19-9,Flusilazole,36
+178,106917-52-6,Flusulfamide,36
+179,117337-19-6,Fluthiacet-methyl,36
+180,69409-94-5,Fluvalinate,36
+181,133-07-3,Folpet,36
+182,68157-60-8,Forchlorfenuron,37
+183,50-00-0,Formaldehyde,37
+184,22259-30-9,Formetanate,37
+185,23422-53-9,Formetanate,37
+186,98886-44-3,Fosthiazate,37
+187,65907-30-4,Furathiocarb,37
+188,98-01-1,Furfural,37
+189,121776-33-8,Furilazole,37
+190,77182-82-2,Glufosinate-ammonium,37
+191,1071-83-6,Glyphosate,37
+192,108173-90-6,Guazatine,37
+193,111872-58-3,Halfenprox,37
+194,100784-20-1,Halosulfuron-methyl,37
+195,69806-40-2,Haloxyfop-methyl,37
+196,23560-59-0,Heptenophos,37
+197,118-74-1,hexachlorobenzene  /,38
+198,86479-06-3,Hexaflumuron,38
+200,78587-05-0,Hexythiazox,38
+201,74-90-8,Hydrogen cyanide**,38
+202,35554-44-0,Imazalil,38
+203,58594-72-2,Imazalil sulfate,38
+204,138261-41-3,Imidacloprid,38
+205,72963-72-5,Imiprothrin,38
+206,173584-44-6,Indoxacarb,38
+207,125225-28-7,Ipconazole,38
+208,36734-19-7,Iprodione,38
+209,140923-17-7,Iprovalicarb,38
+210,42509-80-8,Isazofos,38
+211,1255734-28-1,Isoflucypram,38
+212,881685-58-1,Isopyrazam,39
+213,141112-29-0,Isoxaflutole,39
+214,18854-01-8,Isoxathion,39
+215,143390-89-0,Kresoxim-methyl,39
+216,77501-63-4,Lactofen,39
+217,91465-08-6,Lambda-cyhalothrin,39
+218,58-89-9,Lindane,39
+219,330-55-2,Linuron,39
+220,103055-07-8,Lufenuron,39
+221,12057-74-8,Magnesium phosphide,39
+222,121-75-5,Malathion,39
+223,8018-01-7,Mancozeb,39
+224,12427-38-2,Maneb,39
+225,2595-54-2,Mecarbam,39
+226,7085-19-0,Mecoprop; MCPP,39
+227,110235-47-7,Mepanipyrim,39
+228,131-72-6,Meptyldinocap,40
+230,139968-49-3,Metaflumizone,40
+231,137-41-7,Metam-potassium,40
+232,137-42-8,Metam-sodium,40
+233,18691-97-9,Methabenzthiazuron,40
+234,10265-92-6,Methamidophos,40
+235,950-37-8,Methidathion,40
+236,2032-65-7,Methiocarb,40
+237,16752-77-5,Methomyl,40
+238,72-43-5,Methoxychlor,40
+239,74-83-9,Methyl bromide,40
+240,9006-42-2,Metiram,40
+241,21087-64-9,Metribuzin,40
+242,7786-34-7,Mevinphos,40
+244,2212-67-1,Molinate,40
+245,71526-07-3,MON 4660; AD 67,41
+246,6923-22-4,Monocrotophos,41
+247,300-76-5,Naled,41
+248,54-11-5,Nicotine,41
+249,150824-47-8,Nitenpyram,41
+250,98-95-3,Nitrobenzene,41
+251,121451-02-3,Noviflumuron,41
+252,1113-02-6,Omethoate,41
+253,19044-88-3,Oryzalin,41
+254,19666-30-9,Oxadiazon,41
+255,23135-22-0,Oxamyl,41
+256,301-12-2,Oxydemeton-methyl,41
+257,42874-03-3,Oxyfluorfen,41
+259,1910-42-5,Paraquat dichloride /,41
+260,56-38-2,Parathion,41
+261,298-00-0,Parathion-methyl,42
+262,87-86-5,PCP; Pentachlorphenol,42
+263,40487-42-1,Pendimethalin,42
+264,2597-03-7,Phenthoate,42
+265,298-02-2,Phorate,42
+266,732-11-6,Phosmet,42
+267,13171-21-6,Phosphamidon,42
+268,7803-51-2,Phosphine,42
+269,23103-98-2,Pirimicarb,42
+270,29232-93-7,Pirimiphos-methyl,42
+271,299-45-6,Potasan,42
+272,23031-36-9,Prallethrin,42
+273,32809-16-8,Procymidone,42
+274,41198-08-7,Profenofos,42
+275,139001-49-3,Profoxydim,42
+276,1918-16-7,Propachlor,42
+277,2312-35-8,Propargite,42
+278,31218-83-4,Propetamphos,43
+279,60207-90-1,Propiconazole,43
+280,12071-83-9,Propineb,43
+281,114-26-1,Propoxur,43
+282,75-56-9,"Propylene oxide,",43
+283,189278-12-4,Proquinazid,43
+284,34643-46-4,Prothiofos,43
+285,123312-89-0,Pymetrozine,43
+286,77458-01-6,Pyraclofos,43
+287,129630-19-9,Pyraflufen-ethyl,43
+288,6814-58-0,Pyrazachlor,43
+289,13457-18-6,Pyrazophos,43
+290,108-34-9,Pyrazoxon,43
+291,8003-34-7,"Pyrethrins, Pyrethrum",43
+292,96489-71-3,Pyridaben,43
+293,179101-81-6,Pyridalyl,43
+294,119-12-0,"Pyridiphenthion,",44
+295,105779-78-0,Pyrimidifen,44
+296,13593-03-8,Quinalphos,44
+297,2797-51-5,Quinoclamine,44
+298,148-24-3,Quinolin-8-ol; 8-,44
+299,124495-18-7,Quinoxyfen,44
+300,119738-06-6,Quizalofop-p-tefuryl,44
+301,10453-86-8,Resmethrin,44
+302,83-79-4,Rotenone,44
+303,105024-66-6,Silafluofen,44
+304,122-34-9,Simazine,44
+305,143-33-9,Sodium cyanide,44
+306,62-74-8,Sodium fluoroacetate,44
+307,187166-15-0,Spinetoram,44
+308,168316-95-8,Spinosad,44
+309,148477-71-8,Spirodiclofen,44
+310,57-24-9,Strychnine,45
+311,4151-50-2,Sulfluramid,45
+312,3689-24-5,Sulfotep,45
+313,946578-00-3,Sulfoxaflor,45
+314,102851-06-9,Tau-fluvalinate,45
+315,21564-17-0,TCMTB,45
+316,107534-96-3,Tebuconazole,45
+317,96182-53-5,Tebupirimifos,45
+318,79538-32-2,Tefluthrin,45
+319,3383-96-8,Temephos,45
+320,149979-41-9,Tepraloxydim,45
+321,13071-79-9,Terbufos,45
+322,2593-15-9,Terrazole; Etridiazole,45
+323,22248-79-9,Tetrachlorvinphos,45
+324,112281-77-3,Tetraconazole,45
+325,7696-12-0,Tetramethrin,45
+326,148-79-8,Thiabendazole,45
+327,111988-49-9,Thiacloprid,46
+328,153719-23-4,Thiamethoxam,46
+329,59669-26-0,Thiodicarb,46
+330,39196-18-4,Thiofanox,46
+331,640-15-3,Thiometon,46
+332,23564-05-8,Thiophanate-methyl,46
+333,62-56-6,Thiourea,46
+334,137-26-8,Thiram,46
+335,137-26-8,Thiram in formulations,46
+336,129558-76-5,Tolfenpyrad,46
+337,731-27-1,Tolylfluanid,46
+338,66841-25-6,Tralomethrin,46
+339,2303-17-5,Tri-allate,46
+340,55219-65-3,Triadimenol,46
+341,24017-47-8,Triazophos,46
+342,78-48-8,"Tribufos, Tribuphos",46
+344,52-68-6,Trichlorfon,47
+345,76-03-9,Trichloroacetic acid,47
+346,81412-43-3,Tridemorph,47
+347,68694-11-1,Triflumizole,47
+348,1582-09-8,Trifluralin,47
+349,126535-15-7,Triflusulfuron-methyl,47
+350,37248-47-8,Validamycin,47
+351,2275-23-2,Vamidothion,47
+352,50471-44-8,Vinclozolin,47
+353,81-81-2,Warfarin,47
+354,2655-14-3,XMC,47
+355,23783-98-4,Z-Phosphamidon,47
+356,1315501-18-8,zeta-Cypermethrin,47
+357,1314-84-7,Zinc phosphide,47
+358,137-30-4,Ziram,47

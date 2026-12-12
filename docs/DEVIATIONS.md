@@ -8,3 +8,14 @@ herbicide and insecticide salts or esters take the WHO class of their listed par
 chlorobenzilate. Each is a row in `data/curated_matches.csv` or `data/convention_aliases.csv` with its reason. The plan
 already allowed curated matches (analysis plan, "Criteria and sources"); no rule changed. Effect: ethylene dibromide now
 meets criterion 2 and chlorbenzilate criterion 6; the other nine move from "not classified" to a WHO class below Ib.
+
+## DEV-2 (12 December 2026): PAN name matching rules and aliases
+
+Results seen: yes (the first comparison listed PAN names that matched nothing). The analysis plan fixed "exact name and
+curated aliases only" for the PAN comparison. Exact matching is applied to the printed name and to each alternative in a
+PAN entry separated by ";" or "/", with trailing punctuation removed, against the study 24 synonym table and the universe's
+ISO keys. Five curated aliases (`data/pan_aliases.csv`, each with a reason) resolve inverted or salt-qualified names. PAN
+names that still match nothing are written to `outputs/pan_comparison.csv` and reported. No fuzzy matching. The list's own
+row numbering (last row 358, 349 rows read, 97.5%) is the completeness check; the Phase 2 plan's 5% rule is met. Salts of
+glyphosate are not mapped to PAN's "Glyphosate" (one name, three universe keys); it meets none of criteria 1 to 7 and is
+reported as unmatched.
