@@ -37,7 +37,7 @@ def test_every_register_row_has_hash_and_date_or_is_unavailable():
 def test_required_sources_are_registered():
     ids = {r["source_id"] for r in ROWS}
     assert {"echa_annex_vi", "who_hazard_2019", "eu_active_substances", "dppqs_use", "stockholm_annexes",
-            "rotterdam_annex3", "montreal_controlled", "pan_hhp_list", "pan_india_counts"} <= ids
+            "rotterdam_annex3", "montreal_controlled", "who_hhp_guidelines", "pan_hhp_list", "pan_india_counts"} <= ids
 
 
 @pytest.mark.parametrize("row", ROWS, ids=lambda r: r["source_id"])
