@@ -1,0 +1,397 @@
+active_key,source_id,status,locator
+"1,3-dichloropropene",who_hazard_2019,unmatched,
+"1,3-dichloropropene",echa_annex_vi,unmatched,
+1-naphthylacetic acid,who_hazard_2019,resolved,PDF p. 49
+1-naphthylacetic acid,echa_annex_vi,unmatched,
+"2,4,5-t",who_hazard_2019,unmatched,
+"2,4,5-t",echa_annex_vi,resolved,ATP23 row 1668; index 607-041-00-9
+"2,4-d",who_hazard_2019,resolved,PDF p. 34
+"2,4-d",echa_annex_vi,resolved,ATP23 row 1666; index 607-039-00-8
+"2,4-d-ethyl",who_hazard_2019,unmatched,
+"2,4-d-ethyl",echa_annex_vi,unmatched,
+"2,4-d-sodium",who_hazard_2019,unmatched,
+"2,4-d-sodium",echa_annex_vi,unmatched,
+2-methoxyethylmercury chloride,who_hazard_2019,unmatched,
+2-methoxyethylmercury chloride,echa_annex_vi,resolved,ATP23 row 861; index 080-009-00-4
+acequinocyl,who_hazard_2019,unmatched,
+acequinocyl,echa_annex_vi,resolved,ATP23 row 1613; index 606-144-00-6
+acifluorfen-sodium,who_hazard_2019,curated,PDF p. 31
+acifluorfen-sodium,echa_annex_vi,unmatched,
+alachlor,who_hazard_2019,resolved,PDF p. 31
+alachlor,echa_annex_vi,resolved,ATP23 row 3449; index 616-015-00-6
+aldicarb,who_hazard_2019,resolved,PDF p. 25
+aldicarb,echa_annex_vi,resolved,ATP23 row 52; index 006-017-00-X
+aldrin,who_hazard_2019,unmatched,
+aldrin,echa_annex_vi,resolved,ATP23 row 1024; index 602-048-00-3
+allethrin,who_hazard_2019,resolved,PDF p. 31
+allethrin,echa_annex_vi,unmatched,
+alpha-cypermethrin,who_hazard_2019,resolved,PDF p. 33
+alpha-cypermethrin,echa_annex_vi,unmatched,
+ametoctradin,who_hazard_2019,resolved,PDF p. 45
+ametoctradin,echa_annex_vi,unmatched,
+ametryn,who_hazard_2019,resolved,PDF p. 31
+ametryn,echa_annex_vi,resolved,ATP23 row 3019; index 613-010-00-0
+ammonium sulfamate,who_hazard_2019,resolved,PDF p. 45
+ammonium sulfamate,echa_annex_vi,unmatched,
+anilofos,who_hazard_2019,resolved,PDF p. 31
+anilofos,echa_annex_vi,unmatched,
+atrazine,who_hazard_2019,resolved,PDF p. 45
+atrazine,echa_annex_vi,resolved,ATP23 row 3078; index 613-068-00-7
+azimsulfuron,who_hazard_2019,resolved,PDF p. 53
+azimsulfuron,echa_annex_vi,resolved,ATP23 row 3173; index 613-163-00-3
+azinphos-ethyl,who_hazard_2019,resolved,PDF p. 27
+azinphos-ethyl,echa_annex_vi,resolved,ATP23 row 312; index 015-056-00-1
+azinphos-methyl,who_hazard_2019,resolved,PDF p. 27
+azinphos-methyl,echa_annex_vi,resolved,ATP23 row 295; index 015-039-00-9
+barium carbonate,who_hazard_2019,unmatched,
+barium carbonate,echa_annex_vi,resolved,ATP23 row 831; index 056-003-00-2
+bendiocarb,who_hazard_2019,resolved,PDF p. 31
+bendiocarb,echa_annex_vi,resolved,ATP23 row 80; index 006-046-00-8
+benfuracarb,who_hazard_2019,resolved,PDF p. 31
+benfuracarb,echa_annex_vi,resolved,ATP23 row 121; index 006-088-00-7
+benomyl,who_hazard_2019,resolved,PDF p. 53
+benomyl,echa_annex_vi,resolved,ATP23 row 3060; index 613-049-00-3
+bensulfuron-methyl,who_hazard_2019,resolved,PDF p. 53
+bensulfuron-methyl,echa_annex_vi,unmatched,
+bentazone,who_hazard_2019,resolved,PDF p. 31
+bentazone,echa_annex_vi,resolved,ATP23 row 3021; index 613-012-00-1
+binapacryl,who_hazard_2019,unmatched,
+binapacryl,echa_annex_vi,resolved,ATP23 row 2480; index 609-024-00-1
+bioallethrin,who_hazard_2019,resolved,PDF p. 32
+bioallethrin,echa_annex_vi,unmatched,
+bispyribac-sodium,who_hazard_2019,curated,PDF p. 45
+bispyribac-sodium,echa_annex_vi,unmatched,
+bistrifluron,who_hazard_2019,unmatched,
+bistrifluron,echa_annex_vi,unmatched,
+bitertanol,who_hazard_2019,resolved,PDF p. 53
+bitertanol,echa_annex_vi,unmatched,
+brodifacoum,who_hazard_2019,resolved,PDF p. 25
+brodifacoum,echa_annex_vi,resolved,ATP23 row 1797; index 607-172-00-1
+buprofezin,who_hazard_2019,resolved,PDF p. 45
+buprofezin,echa_annex_vi,unmatched,
+butachlor,who_hazard_2019,resolved,PDF p. 45
+butachlor,echa_annex_vi,unmatched,
+calcium arsenate,who_hazard_2019,resolved,PDF p. 27
+calcium arsenate,echa_annex_vi,unmatched,
+calcium cyanide,who_hazard_2019,resolved,PDF p. 25
+calcium cyanide,echa_annex_vi,resolved,ATP23 row 590; index 020-002-00-5
+camphechlor,who_hazard_2019,unmatched,
+camphechlor,echa_annex_vi,resolved,ATP23 row 1020; index 602-044-00-1
+captafol,who_hazard_2019,resolved,PDF p. 25
+captafol,echa_annex_vi,resolved,ATP23 row 3057; index 613-046-00-7
+carbaryl,who_hazard_2019,resolved,PDF p. 32
+carbaryl,echa_annex_vi,resolved,ATP23 row 46; index 006-011-00-7
+carbophenothion,who_hazard_2019,unmatched,
+carbophenothion,echa_annex_vi,resolved,ATP23 row 300; index 015-044-00-6
+carfentrazone-ethyl,who_hazard_2019,unmatched,
+carfentrazone-ethyl,echa_annex_vi,resolved,ATP23 row 1931; index 607-309-00-5
+carpropamid,who_hazard_2019,resolved,PDF p. 54
+carpropamid,echa_annex_vi,unmatched,
+chinomethionat,who_hazard_2019,resolved,PDF p. 45
+chinomethionat,echa_annex_vi,resolved,ATP23 row 1508; index 606-036-00-9
+chlorbenzilate,who_hazard_2019,unmatched,
+chlorbenzilate,echa_annex_vi,unmatched,
+chlordane,who_hazard_2019,resolved,PDF p. 32
+chlordane,echa_annex_vi,resolved,ATP23 row 1023; index 602-047-00-8
+chlorfenvinphos,who_hazard_2019,resolved,PDF p. 27
+chlorfenvinphos,echa_annex_vi,resolved,ATP23 row 327; index 015-071-00-3
+chlormequat chloride,who_hazard_2019,resolved,PDF p. 32
+chlormequat chloride,echa_annex_vi,resolved,ATP23 row 139; index 007-003-00-6
+chlorpropham,who_hazard_2019,resolved,PDF p. 54
+chlorpropham,echa_annex_vi,resolved,ATP23 row 128; index 006-096-00-0
+chlorpyrifos-methyl,who_hazard_2019,unmatched,
+chlorpyrifos-methyl,echa_annex_vi,resolved,ATP23 row 441; index 015-186-00-9
+chromafenozide,who_hazard_2019,unmatched,
+chromafenozide,echa_annex_vi,unmatched,
+cinmethylin,who_hazard_2019,resolved,PDF p. 46
+cinmethylin,echa_annex_vi,resolved,ATP23 row 1184; index 603-093-00-1
+copper acetoarsenite,who_hazard_2019,unmatched,
+copper acetoarsenite,echa_annex_vi,unmatched,
+coumachlor,who_hazard_2019,unmatched,
+coumachlor,echa_annex_vi,resolved,ATP23 row 1684; index 607-057-00-6
+coumatetralyl,who_hazard_2019,resolved,PDF p. 27
+coumatetralyl,echa_annex_vi,resolved,ATP23 row 1686; index 607-059-00-7
+cuprous oxide,who_hazard_2019,resolved,PDF p. 33
+cuprous oxide,echa_annex_vi,unmatched,
+cyazofamid,who_hazard_2019,resolved,PDF p. 55
+cyazofamid,echa_annex_vi,resolved,ATP23 row 3598; index 616-166-00-8
+cyflumetofen,who_hazard_2019,resolved,PDF p. 46
+cyflumetofen,echa_annex_vi,resolved,ATP23 row 2343; index 607-733-00-0
+cyfluthrin,who_hazard_2019,resolved,PDF p. 27
+cyfluthrin,echa_annex_vi,resolved,ATP23 row 1875; index 607-253-00-1
+cyhalofop-butyl,who_hazard_2019,curated,PDF p. 55
+cyhalofop-butyl,echa_annex_vi,unmatched,
+cymoxanil,who_hazard_2019,resolved,PDF p. 33
+cymoxanil,echa_annex_vi,resolved,ATP23 row 3469; index 616-035-00-5
+cyphenothrin,who_hazard_2019,resolved,PDF p. 33
+cyphenothrin,echa_annex_vi,unmatched,
+dalapon,who_hazard_2019,resolved,PDF p. 55
+dalapon,echa_annex_vi,unmatched,
+ddt,who_hazard_2019,resolved,PDF p. 34
+ddt,echa_annex_vi,resolved,ATP23 row 1021; index 602-045-00-7
+diazinon,who_hazard_2019,resolved,PDF p. 34
+diazinon,echa_annex_vi,resolved,ATP23 row 296; index 015-040-00-4
+dibromochloropropane,who_hazard_2019,unmatched,
+dibromochloropropane,echa_annex_vi,unmatched,
+dichlormate,who_hazard_2019,unmatched,
+dichlormate,echa_annex_vi,unmatched,
+dichlorvos,who_hazard_2019,resolved,PDF p. 28
+dichlorvos,echa_annex_vi,resolved,ATP23 row 275; index 015-019-00-X
+diclofop-methyl,who_hazard_2019,unmatched,
+diclofop-methyl,echa_annex_vi,resolved,ATP23 row 1791; index 607-165-00-3
+dicofol,who_hazard_2019,resolved,PDF p. 34
+dicofol,echa_annex_vi,resolved,ATP23 row 1135; index 603-044-00-4
+dicrotophos,who_hazard_2019,resolved,PDF p. 28
+dicrotophos,echa_annex_vi,resolved,ATP23 row 329; index 015-073-00-4
+dieldrin,who_hazard_2019,unmatched,
+dieldrin,echa_annex_vi,resolved,ATP23 row 1025; index 602-049-00-9
+diflubenzuron,who_hazard_2019,resolved,PDF p. 46
+diflubenzuron,echa_annex_vi,unmatched,
+dimethomorph,who_hazard_2019,resolved,PDF p. 47
+dimethomorph,echa_annex_vi,resolved,ATP23 row 3112; index 613-102-00-0
+dinocap,who_hazard_2019,resolved,PDF p. 35
+dinocap,echa_annex_vi,resolved,ATP23 row 2479; index 609-023-00-6
+disulfoton,who_hazard_2019,resolved,PDF p. 25
+disulfoton,echa_annex_vi,resolved,ATP23 row 316; index 015-060-00-3
+dithianon,who_hazard_2019,resolved,PDF p. 35
+dithianon,echa_annex_vi,resolved,ATP23 row 3030; index 613-021-00-0
+diuron,who_hazard_2019,resolved,PDF p. 47
+diuron,echa_annex_vi,resolved,ATP23 row 50; index 006-015-00-9
+dodine,who_hazard_2019,resolved,PDF p. 35
+dodine,echa_annex_vi,resolved,ATP23 row 1703; index 607-076-00-X
+edifenphos,who_hazard_2019,resolved,PDF p. 28
+edifenphos,echa_annex_vi,resolved,ATP23 row 377; index 015-121-00-4
+endosulfan,who_hazard_2019,resolved,PDF p. 35
+endosulfan,echa_annex_vi,resolved,ATP23 row 1028; index 602-052-00-5
+endrin,who_hazard_2019,unmatched,
+endrin,echa_annex_vi,resolved,ATP23 row 1027; index 602-051-00-X
+epn,who_hazard_2019,resolved,PDF p. 25
+epn,echa_annex_vi,unmatched,
+ethion,who_hazard_2019,resolved,PDF p. 35
+ethion,echa_annex_vi,resolved,ATP23 row 303; index 015-047-00-2
+ethylene dibromide,who_hazard_2019,unmatched,
+ethylene dibromide,echa_annex_vi,curated,ATP23 row 986; index 602-010-00-6
+ethylmercury chloride,who_hazard_2019,unmatched,
+ethylmercury chloride,echa_annex_vi,unmatched,
+etofenprox,who_hazard_2019,resolved,PDF p. 56
+etofenprox,echa_annex_vi,resolved,ATP23 row 1421; index 604-091-00-3
+famoxadone,who_hazard_2019,resolved,PDF p. 56
+famoxadone,echa_annex_vi,resolved,ATP23 row 2926; index 612-206-00-3
+fenamidone,who_hazard_2019,resolved,PDF p. 47
+fenamidone,echa_annex_vi,resolved,ATP23 row 3216; index 613-206-00-6
+fenarimol,who_hazard_2019,resolved,PDF p. 47
+fenarimol,echa_annex_vi,resolved,ATP23 row 1195; index 603-104-00-X
+fenitrothion,who_hazard_2019,resolved,PDF p. 35
+fenitrothion,echa_annex_vi,resolved,ATP23 row 310; index 015-054-00-0
+fenobucarb,who_hazard_2019,resolved,PDF p. 36
+fenobucarb,echa_annex_vi,resolved,ATP23 row 118; index 006-085-00-0
+fenoxanil,who_hazard_2019,unmatched,
+fenoxanil,echa_annex_vi,unmatched,
+fenoxaprop-p-ethyl,who_hazard_2019,resolved,PDF p. 47
+fenoxaprop-p-ethyl,echa_annex_vi,resolved,ATP23 row 2317; index 607-707-00-9
+fenpropathrin,who_hazard_2019,resolved,PDF p. 36
+fenpropathrin,echa_annex_vi,resolved,ATP23 row 1861; index 607-239-00-5
+fenthion,who_hazard_2019,resolved,PDF p. 36
+fenthion,echa_annex_vi,resolved,ATP23 row 304; index 015-048-00-8
+fentin acetate,who_hazard_2019,resolved,PDF p. 36
+fentin acetate,echa_annex_vi,resolved,ATP23 row 784; index 050-003-00-6
+fentin hydroxide,who_hazard_2019,resolved,PDF p. 36
+fentin hydroxide,echa_annex_vi,resolved,ATP23 row 785; index 050-004-00-1
+fenvalerate,who_hazard_2019,resolved,PDF p. 36
+fenvalerate,echa_annex_vi,unmatched,
+ferbam,who_hazard_2019,resolved,PDF p. 56
+ferbam,echa_annex_vi,resolved,ATP23 row 85; index 006-051-00-5
+fluazaindolizine,who_hazard_2019,unmatched,
+fluazaindolizine,echa_annex_vi,unmatched,
+fluazifop-p-butyl,who_hazard_2019,resolved,PDF p. 48
+fluazifop-p-butyl,echa_annex_vi,resolved,ATP23 row 1927; index 607-305-00-3
+flucetosulfuron,who_hazard_2019,unmatched,
+flucetosulfuron,echa_annex_vi,unmatched,
+fluchloralin,who_hazard_2019,resolved,PDF p. 36
+fluchloralin,echa_annex_vi,unmatched,
+flufenacet,who_hazard_2019,resolved,PDF p. 36
+flufenacet,echa_annex_vi,resolved,ATP23 row 3174; index 613-164-00-9
+flufenoxuron,who_hazard_2019,resolved,PDF p. 48
+flufenoxuron,echa_annex_vi,resolved,ATP23 row 3633; index 616-206-00-4
+flurochloridone,who_hazard_2019,resolved,PDF p. 48
+flurochloridone,echa_annex_vi,resolved,ATP23 row 3340; index 613-334-00-2
+flusilazole,who_hazard_2019,resolved,PDF p. 36
+flusilazole,echa_annex_vi,resolved,ATP23 row 225; index 014-017-00-6
+fluvalinate,who_hazard_2019,resolved,PDF p. 37
+fluvalinate,echa_annex_vi,unmatched,
+formothion,who_hazard_2019,resolved,PDF p. 37
+formothion,echa_annex_vi,resolved,ATP23 row 313; index 015-057-00-7
+fosetyl-aluminium,who_hazard_2019,resolved,PDF p. 57
+fosetyl-aluminium,echa_annex_vi,resolved,ATP23 row 127; index 006-095-00-5
+halosulfuron-methyl,who_hazard_2019,unmatched,
+halosulfuron-methyl,echa_annex_vi,resolved,ATP23 row 3335; index 613-329-00-5
+hch,who_hazard_2019,resolved,PDF p. 37
+hch,echa_annex_vi,unmatched,
+heptachlor,who_hazard_2019,unmatched,
+heptachlor,echa_annex_vi,resolved,ATP23 row 1022; index 602-046-00-2
+hexazinone,who_hazard_2019,resolved,PDF p. 37
+hexazinone,echa_annex_vi,resolved,ATP23 row 3142; index 613-132-00-4
+imiprothrin,who_hazard_2019,resolved,PDF p. 37
+imiprothrin,echa_annex_vi,resolved,ATP23 row 3266; index 613-259-00-5
+iodosulfuron-methyl-sodium,who_hazard_2019,unmatched,
+iodosulfuron-methyl-sodium,echa_annex_vi,unmatched,
+iprodione,who_hazard_2019,resolved,PDF p. 48
+iprodione,echa_annex_vi,resolved,ATP23 row 3488; index 616-054-00-9
+isoprothiolane,who_hazard_2019,resolved,PDF p. 38
+isoprothiolane,echa_annex_vi,unmatched,
+isoproturon,who_hazard_2019,resolved,PDF p. 38
+isoproturon,echa_annex_vi,resolved,ATP23 row 78; index 006-044-00-7
+lead arsenate,who_hazard_2019,resolved,PDF p. 28
+lead arsenate,echa_annex_vi,unmatched,
+leptophos,who_hazard_2019,unmatched,
+leptophos,echa_annex_vi,resolved,ATP23 row 349; index 015-093-00-3
+lindane,who_hazard_2019,unmatched,
+lindane,echa_annex_vi,resolved,ATP23 row 1019; index 602-043-00-6
+linuron,who_hazard_2019,resolved,PDF p. 49
+linuron,echa_annex_vi,resolved,ATP23 row 56; index 006-021-00-1
+magnesium phosphide,who_hazard_2019,unmatched,
+magnesium phosphide,echa_annex_vi,unmatched,
+malathion,who_hazard_2019,resolved,PDF p. 49
+malathion,echa_annex_vi,resolved,ATP23 row 297; index 015-041-00-X
+maleic hydrazide,who_hazard_2019,resolved,PDF p. 58
+maleic hydrazide,echa_annex_vi,unmatched,
+mcpa,who_hazard_2019,resolved,PDF p. 38
+mcpa,echa_annex_vi,resolved,ATP23 row 1678; index 607-051-00-3
+menazon,who_hazard_2019,unmatched,
+menazon,echa_annex_vi,resolved,ATP23 row 309; index 015-053-00-5
+mephosfolan,who_hazard_2019,unmatched,
+mephosfolan,echa_annex_vi,resolved,ATP23 row 350; index 015-094-00-9
+mesosulfuron-methyl,who_hazard_2019,unmatched,
+mesosulfuron-methyl,echa_annex_vi,resolved,ATP23 row 2339; index 607-729-00-9
+metaflumizone,who_hazard_2019,resolved,PDF p. 58
+metaflumizone,echa_annex_vi,resolved,ATP23 row 3654; index 616-227-00-9
+methabenzthiazuron,who_hazard_2019,resolved,PDF p. 49
+methabenzthiazuron,echa_annex_vi,resolved,ATP23 row 3147; index 613-137-00-1
+methomyl,who_hazard_2019,resolved,PDF p. 29
+methomyl,echa_annex_vi,resolved,ATP23 row 79; index 006-045-00-2
+metofluthrin,who_hazard_2019,resolved,PDF p. 49
+metofluthrin,echa_annex_vi,unmatched,
+metoxuron,who_hazard_2019,resolved,PDF p. 49
+metoxuron,echa_annex_vi,resolved,ATP23 row 67; index 006-033-00-7
+metsulfuron-methyl,who_hazard_2019,curated,PDF p. 58
+metsulfuron-methyl,echa_annex_vi,resolved,ATP23 row 3149; index 613-139-00-2
+mevinphos,who_hazard_2019,resolved,PDF p. 25
+mevinphos,echa_annex_vi,resolved,ATP23 row 276; index 015-020-00-5
+milbemectin,who_hazard_2019,unmatched,
+milbemectin,echa_annex_vi,resolved,ATP23 row 2237; index 607-621-00-1
+monocrotophos,who_hazard_2019,resolved,PDF p. 29
+monocrotophos,echa_annex_vi,resolved,ATP23 row 328; index 015-072-00-9
+myclobutanil,who_hazard_2019,resolved,PDF p. 39
+myclobutanil,echa_annex_vi,resolved,ATP23 row 3144; index 613-134-00-5
+nickel chloride,who_hazard_2019,unmatched,
+nickel chloride,echa_annex_vi,unmatched,
+nicotine,who_hazard_2019,resolved,PDF p. 29
+nicotine,echa_annex_vi,resolved,ATP23 row 3360; index 614-001-00-4
+nitrofen,who_hazard_2019,resolved,PDF p. 49
+nitrofen,echa_annex_vi,resolved,ATP23 row 2496; index 609-040-00-9
+orthosulfamuron,who_hazard_2019,unmatched,
+orthosulfamuron,echa_annex_vi,unmatched,
+oxadiazon,who_hazard_2019,resolved,PDF p. 59
+oxadiazon,echa_annex_vi,resolved,ATP23 row 1517; index 606-045-00-8
+oxycarboxin,who_hazard_2019,resolved,PDF p. 50
+oxycarboxin,echa_annex_vi,resolved,ATP23 row 94; index 006-060-00-4
+paradichlorobenzene,who_hazard_2019,unmatched,
+paradichlorobenzene,echa_annex_vi,unmatched,
+parathion,who_hazard_2019,resolved,PDF p. 26
+parathion,echa_annex_vi,resolved,ATP23 row 290; index 015-034-00-1
+parathion-methyl,who_hazard_2019,resolved,PDF p. 26
+parathion-methyl,echa_annex_vi,resolved,ATP23 row 291; index 015-035-00-7
+penoxsulam,who_hazard_2019,resolved,PDF p. 59
+penoxsulam,echa_annex_vi,unmatched,
+pentachlorophenol,who_hazard_2019,resolved,PDF p. 29
+pentachlorophenol,echa_annex_vi,resolved,ATP23 row 1338; index 604-002-00-8
+phenylmercury acetate,who_hazard_2019,resolved,PDF p. 26
+phenylmercury acetate,echa_annex_vi,resolved,ATP23 row 863; index 080-011-00-5
+phorate,who_hazard_2019,resolved,PDF p. 26
+phorate,echa_annex_vi,resolved,ATP23 row 289; index 015-033-00-6
+phosphamidon,who_hazard_2019,resolved,PDF p. 26
+phosphamidon,echa_annex_vi,resolved,ATP23 row 278; index 015-022-00-6
+pinoxaden,who_hazard_2019,resolved,PDF p. 50
+pinoxaden,echa_annex_vi,resolved,ATP23 row 2336; index 607-726-00-2
+pirimiphos-methyl,who_hazard_2019,resolved,PDF p. 40
+pirimiphos-methyl,echa_annex_vi,resolved,ATP23 row 390; index 015-134-00-5
+prallethrin,who_hazard_2019,resolved,PDF p. 40
+prallethrin,echa_annex_vi,resolved,ATP23 row 2051; index 607-431-00-9
+pretilachlor,who_hazard_2019,resolved,PDF p. 59
+pretilachlor,echa_annex_vi,unmatched,
+prohexadione-calcium,who_hazard_2019,unmatched,
+prohexadione-calcium,echa_annex_vi,unmatched,
+propanil,who_hazard_2019,resolved,PDF p. 40
+propanil,echa_annex_vi,resolved,ATP23 row 3443; index 616-009-00-3
+propetamphos,who_hazard_2019,resolved,PDF p. 29
+propetamphos,echa_annex_vi,resolved,ATP23 row 392; index 015-136-00-6
+propoxur,who_hazard_2019,resolved,PDF p. 41
+propoxur,echa_annex_vi,resolved,ATP23 row 51; index 006-016-00-4
+pyrithiobac-sodium,who_hazard_2019,curated,PDF p. 50
+pyrithiobac-sodium,echa_annex_vi,unmatched,
+quintozene,who_hazard_2019,resolved,PDF p. 60
+quintozene,echa_annex_vi,resolved,ATP23 row 2499; index 609-043-00-5
+quizalofop-ethyl,who_hazard_2019,curated,PDF p. 41
+quizalofop-ethyl,echa_annex_vi,unmatched,
+quizalofop-p-tefuryl,who_hazard_2019,resolved,PDF p. 41
+quizalofop-p-tefuryl,echa_annex_vi,resolved,ATP23 row 1994; index 607-373-00-4
+renofluthrin,who_hazard_2019,unmatched,
+renofluthrin,echa_annex_vi,unmatched,
+s-bioallethrin,who_hazard_2019,unmatched,
+s-bioallethrin,echa_annex_vi,unmatched,
+simazine,who_hazard_2019,resolved,PDF p. 60
+simazine,echa_annex_vi,resolved,ATP23 row 2807; index 612-088-00-3
+sodium cyanide,who_hazard_2019,resolved,PDF p. 29
+sodium cyanide,echa_annex_vi,unmatched,
+sodium methanearsonate,who_hazard_2019,unmatched,
+sodium methanearsonate,echa_annex_vi,unmatched,
+sodium p-nitrophenolate,who_hazard_2019,unmatched,
+sodium p-nitrophenolate,echa_annex_vi,unmatched,
+spiromesifen,who_hazard_2019,unmatched,
+spiromesifen,echa_annex_vi,unmatched,
+sulfosulfuron,who_hazard_2019,unmatched,
+sulfosulfuron,echa_annex_vi,resolved,ATP23 row 3543; index 616-109-00-7
+sulfoxaflor,who_hazard_2019,resolved,PDF p. 42
+sulfoxaflor,echa_annex_vi,resolved,ATP23 row 3644; index 616-217-00-4
+tca,who_hazard_2019,unmatched,
+tca,echa_annex_vi,resolved,ATP23 row 1631; index 607-004-00-7
+tebufenozide,who_hazard_2019,resolved,PDF p. 61
+tebufenozide,echa_annex_vi,resolved,ATP23 row 3510; index 616-076-00-9
+teflubenzuron,who_hazard_2019,resolved,PDF p. 61
+teflubenzuron,echa_annex_vi,unmatched,
+temephos,who_hazard_2019,resolved,PDF p. 51
+temephos,echa_annex_vi,unmatched,
+tetradifon,who_hazard_2019,resolved,PDF p. 61
+tetradifon,echa_annex_vi,unmatched,
+thiacloprid,who_hazard_2019,resolved,PDF p. 42
+thiacloprid,echa_annex_vi,resolved,ATP23 row 3331; index 613-325-00-3
+thiobencarb,who_hazard_2019,resolved,PDF p. 42
+thiobencarb,echa_annex_vi,resolved,ATP23 row 97; index 006-063-00-0
+thiocyclam hydrogen oxalate,who_hazard_2019,curated,PDF p. 42
+thiocyclam hydrogen oxalate,echa_annex_vi,unmatched,
+thiodicarb,who_hazard_2019,resolved,PDF p. 42
+thiodicarb,echa_annex_vi,unmatched,
+thiometon,who_hazard_2019,resolved,PDF p. 29
+thiometon,echa_annex_vi,resolved,ATP23 row 306; index 015-050-00-9
+transfluthrin,who_hazard_2019,resolved,PDF p. 61
+transfluthrin,echa_annex_vi,resolved,ATP23 row 1845; index 607-223-00-8
+tri-allate,who_hazard_2019,resolved,PDF p. 51
+tri-allate,echa_annex_vi,resolved,ATP23 row 73; index 006-039-00-X
+triadimefon,who_hazard_2019,resolved,PDF p. 42
+triadimefon,echa_annex_vi,resolved,ATP23 row 1509; index 606-037-00-4
+triazophos,who_hazard_2019,resolved,PDF p. 29
+triazophos,echa_annex_vi,resolved,ATP23 row 396; index 015-140-00-8
+trichlorfon,who_hazard_2019,resolved,PDF p. 43
+trichlorfon,echa_annex_vi,resolved,ATP23 row 277; index 015-021-00-0
+tridemorph,who_hazard_2019,resolved,PDF p. 43
+tridemorph,echa_annex_vi,resolved,ATP23 row 3029; index 613-020-00-5
+trifluralin,who_hazard_2019,resolved,PDF p. 61
+trifluralin,echa_annex_vi,resolved,ATP23 row 2502; index 609-046-00-1
+validamycin,who_hazard_2019,resolved,PDF p. 62
+validamycin,echa_annex_vi,unmatched,
+vamidothion,who_hazard_2019,resolved,PDF p. 29
+vamidothion,echa_annex_vi,resolved,ATP23 row 315; index 015-059-00-8
+warfarin,who_hazard_2019,resolved,PDF p. 29
+warfarin,echa_annex_vi,resolved,ATP23 row 1683; index 607-056-00-0
+zinc phosphide,who_hazard_2019,resolved,PDF p. 29
+zinc phosphide,echa_annex_vi,unmatched,

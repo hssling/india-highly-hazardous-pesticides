@@ -1,1 +1,11 @@
 active_key,source_id,source_name,reason
+ethylene dibromide,echa_annex_vi,"1,2-dibromoethane","ECHA lists the same substance as 1,2-dibromoethane"
+bispyribac-sodium,who_hazard_2019,Bispyribac,WHO lists the parent acid; salt takes its class
+cyhalofop-butyl,who_hazard_2019,Cyhalofop,WHO lists the parent acid; ester takes its class
+pyrazosulfuron-ethyl,who_hazard_2019,Pyrazosulfuron,WHO lists the parent; ester takes its class
+chlorimuron-ethyl,who_hazard_2019,Chlorimuron,WHO lists the parent; ester takes its class
+pyrithiobac-sodium,who_hazard_2019,Pyrithiobac sodium,"same substance, spelling"
+quizalofop-ethyl,who_hazard_2019,Quizalofop,WHO lists the parent acid; ester takes its class
+metsulfuron-methyl,who_hazard_2019,Metsulfuron methyl,"same substance, spelling"
+acifluorfen-sodium,who_hazard_2019,Acifluorfen,WHO lists the parent acid; salt takes its class
+thiocyclam hydrogen oxalate,who_hazard_2019,Thiocyclam,WHO lists the parent; the oxalate takes its class
