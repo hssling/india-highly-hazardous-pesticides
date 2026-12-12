@@ -77,7 +77,7 @@ def fig1():
 def fig2():
     cls = pd.read_csv(OUT / "classification.csv", keep_default_na=False)
     groups = {"Registered": ["registered", "registered_with_banned_formulation"],
-              "Restricted (registered)": ["restricted_registered"],
+              "Restricted": ["restricted_registered"],
               "Banned or withdrawn": ["banned", "withdrawn", "banned_formulation_only"], "Refused": ["refused"]}
     colours = [BLUE, TEAL, ORANGE, PURPLE]
     order = ["c1", "c2", "c3", "c4", "c5", "c6", "c7"]

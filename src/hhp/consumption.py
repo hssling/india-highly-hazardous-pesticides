@@ -62,3 +62,8 @@ def share_sets(table, sets, synonyms, overrides=None):
         df.insert(0, "set", name)
         parts.append(df)
     return pd.concat(parts, ignore_index=True)
+
+
+def by_year(group):
+    """Tonnage per year from rows of one name, summing duplicate source rows of the same name."""
+    return {y: float(v) for y, v in group.groupby("year")["value"].sum().items()}

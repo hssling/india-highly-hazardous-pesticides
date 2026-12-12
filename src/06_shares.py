@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from hhp.consumption import _parts, load_overrides, share_sets
+from hhp.consumption import _parts, by_year, load_overrides, share_sets
 from hhp.dppqs import read_table
 from hhp.status import active_key
 
@@ -22,6 +22,8 @@ def main():
     ovr = load_overrides()
     sets = {c: set(cls.loc[cls[c] == "met", "active_key"]) for c in ("c1", "c2", "c3", "c4", "c5", "c6", "c7")}
     sets["main_set"] = set(cls.loc[cls["in_main_set"].astype(str) == "True", "active_key"])
+    sets["main_set_registered"] = set(cls.loc[(cls["in_main_set"].astype(str) == "True")
+                                              & (cls["on_registered"].astype(str) == "True"), "active_key"])
     sets["main_set_plus_formulation_only"] = sets["main_set"] | set(
         cls.loc[cls["met_formulation_only_c6"].astype(str) == "True", "active_key"])
     out = share_sets(table, sets, syn, ovr)
@@ -35,7 +37,7 @@ def main():
         if bad:
             rows.append({"name": name, "unmatched_parts": "; ".join(bad),
                          "declared_unresolved": all(p in declared for p in bad),
-                         **{y: float(v) for y, v in g.set_index("year")["value"].items()}})
+                         **by_year(g)})
     pd.DataFrame(rows).to_csv(OUT / "consumption_unmatched_names.csv", index=False)
 
     main_keys = sets["main_set"]
@@ -45,7 +47,7 @@ def main():
         hit = sorted(k for k in keys if k in main_keys)
         if hit:
             drows.append({"name": name, "main_set_actives": "; ".join(hit), "single_active_row": len(keys) == 1,
-                          **{y: float(v) for y, v in g.set_index("year")["value"].items()}})
+                          **by_year(g)})
     pd.DataFrame(drows).to_csv(OUT / "consumption_main_rows.csv", index=False)
     show = out[(out["set"] == "main_set")][["year", "lower_t", "upper_t", "total_chemical_t", "lower_pct", "upper_pct",
                                             "unmatched_t", "provisional"]]
