@@ -2,7 +2,7 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** version 1.0.0 (12 December 2026) releases the code, classification tables, consumption shares and deviations log. The analysis plan was registered before the classification as version 0.1.0 (doi 10.5281/zenodo.25123229). Deviations (DEV-1 to DEV-4) are in `docs/DEVIATIONS.md`.
+**Status:** version 1.0.0 (12 December 2026, doi 10.5281/zenodo.25126447) releases the code, classification tables, consumption shares and deviations log. The analysis plan was registered before the classification as version 0.1.0 (doi 10.5281/zenodo.25123229). Deviations (DEV-1 to DEV-4) are in `docs/DEVIATIONS.md`.
 
 ## Data
 
