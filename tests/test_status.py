@@ -65,3 +65,9 @@ def test_every_printed_name_in_the_real_lists_resolves():
 def test_kind_prefers_active_when_a_misspelling_is_tagged_garbled():
     syn = pd.concat([pd.DataFrame([("Alpa", "alpha", "alpha", "garbled", "")], columns=SYN.columns), SYN])
     assert build_universe(REG, BAN, syn, OVR).set_index("active_key").loc["alpha", "kind"] == "active"
+
+
+def test_match_ignores_case_and_returns_lowercase_override():
+    assert active_key("ALPHA", SYN, OVR) == "alpha"
+    ovr = pd.DataFrame([("Zed", "Zed_Fixed", "typo")], columns=["name_raw", "active_key", "reason"])
+    assert active_key("zed", SYN, ovr) == "zed_fixed"

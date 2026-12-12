@@ -3,11 +3,19 @@
 Lower bound: rows naming one active that is an HHP. Upper bound: every row naming an HHP, mixtures at full weight.
 Bio-pesticide rows are excluded. A cell that is not reported adds no zero. Product tonnage only.
 """
+from pathlib import Path
+
 import pandas as pd
 
 from hhp.status import active_key
 
 OVR = pd.DataFrame(columns=["name_raw", "active_key", "reason"])
+OVERRIDE_FILE = Path(__file__).resolve().parents[2] / "data" / "dppqs_name_overrides.csv"
+
+
+def load_overrides():
+    """Curated spellings of DPPQS names (data/dppqs_name_overrides.csv)."""
+    return pd.read_csv(OVERRIDE_FILE)
 HEADLINE_YEARS = ["2021-22", "2022-23", "2023-24", "2024-25"]
 
 
@@ -15,8 +23,9 @@ def _parts(name):
     return [p.strip() for p in str(name).split("+") if p.strip()]
 
 
-def share(table, hhp_keys, synonyms, overrides=OVR):
+def share(table, hhp_keys, synonyms, overrides=None):
     """One row per year: lower_t, upper_t, total_chemical_t, lower_pct, upper_pct, rows_not_reported, unmatched_t."""
+    overrides = load_overrides() if overrides is None else overrides
     chem = table[table["section"] == "chemical"]
     keys = {name: [active_key(p, synonyms, overrides) for p in _parts(name)] for name in chem["name"].unique()}
     out = []

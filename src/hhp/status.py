@@ -10,11 +10,11 @@ _NOT_REGISTERED_ORDER = ["banned", "withdrawn", "refused"]
 
 def active_key(name_raw, synonyms, overrides):
     """ISO name for a printed name: a manual override first, then the study 24 synonym table; else None."""
-    name = str(name_raw).strip()
-    hit = overrides[overrides["name_raw"].str.strip() == name]
+    name = str(name_raw).strip().casefold()
+    hit = overrides[overrides["name_raw"].str.strip().str.casefold() == name]
     if len(hit):
-        return str(hit.iloc[0]["active_key"])
-    hit = synonyms[synonyms["name_raw"].str.strip() == name]
+        return str(hit.iloc[0]["active_key"]).lower()
+    hit = synonyms[synonyms["name_raw"].str.strip().str.casefold() == name]
     return str(hit.iloc[0]["iso_name"]).lower() if len(hit) else None
 
 

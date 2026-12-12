@@ -31,8 +31,11 @@ def clp_criterion(category, identified_active):
     return "met" if _CATEGORY.search(str(category)) else "not_met_on_source"
 
 
-def assess_hazard(row, identified):
-    """Criteria 1 to 4 for one row of the hazard file. `identified` is False when the name was not resolved."""
+def assess_hazard(row, identified, kind="active"):
+    """Criteria 1 to 4 for one row of the hazard file. `identified` is False when the name was not resolved.
+    Biological products are listed and not classified."""
+    if kind == "biological":
+        return {c: "not_classified" for c in ("c1", "c2", "c3", "c4")}
     return {"c1": criterion1(row.get("who_class")),
             "c2": clp_criterion(row.get("clp_carc"), identified),
             "c3": clp_criterion(row.get("clp_muta"), identified),
@@ -44,5 +47,6 @@ def identified(key, ids, hazard):
     cas = ids.loc[ids["pesticide_key"] == key, "cas"]
     if len(cas) and not _blank(cas.iloc[0]):
         return True
-    n = hazard.loc[hazard["pesticide_key"] == key, "n_sources_assessed"]
+    column = "active_key" if "active_key" in hazard.columns else "pesticide_key"
+    n = hazard.loc[hazard[column] == key, "n_sources_assessed"]
     return bool(len(n) and n.iloc[0] > 0)

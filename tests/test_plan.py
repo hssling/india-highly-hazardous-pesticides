@@ -24,3 +24,10 @@ def test_plan_discloses_what_had_been_seen():
     seen = PLAN.split("## What had been seen before registration")[1].split("\n## ")[0]
     for value in ("226", "Ia", "1B", "443", "351", "23,331", "PAN India", "120", "study 29"):
         assert value in seen, value
+
+
+def test_plan_states_the_review_fixes():
+    for rule in ("met_formulation_only", "convention_aliases.csv", "dppqs_name_overrides.csv", "third band",
+                 "parent_for_mrl", "366", "falls back to counts", "pages 31-35", "222 of them"):
+        assert rule in PLAN, rule
+    assert "single author" in PLAN

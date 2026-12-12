@@ -35,8 +35,8 @@ def test_cas_match_beats_a_different_spelling():
     assert convention_hits("aldrin tech", LISTS, ids)["c5"] == "met"
 
 
-def test_rotterdam_formulation_entry_meets_c6_and_is_flagged():
-    assert convention_hits("fenthion", LISTS, IDS)["c6"] == "met"
+def test_rotterdam_formulation_entry_is_its_own_state_and_is_flagged():
+    assert convention_hits("fenthion", LISTS, IDS)["c6"] == "met_formulation_only"
     detail = convention_hits_detail("fenthion", LISTS, IDS)
     assert detail[0]["formulation_only"] is True and detail[0]["convention"] == "rotterdam"
 
@@ -77,3 +77,25 @@ def test_every_row_is_in_its_archived_document(row):
         assert row["cas"] in text
     else:
         assert _words(row["substance"][:30]) in text
+
+
+def test_alias_table_finds_isonames_and_group_entries():
+    lists = pd.read_csv(ROOT / "data" / "convention_lists.csv", dtype=str, keep_default_na=False)
+    ids = pd.read_csv(ROOT / "data" / "study25" / "pesticide_ids.csv")
+    assert convention_hits("endosulfan", lists, ids)["c5"] == "met"
+    assert convention_hits("camphechlor", lists, ids)["c5"] == "met"
+    assert convention_hits("camphechlor", lists, ids)["c6"] == "met"
+    assert convention_hits("ethylene dibromide", lists, ids)["c6"] == "met"
+    assert convention_hits("phenylmercury acetate", lists, ids)["c6"] == "met"
+    assert convention_hits("parathion-methyl", lists, ids)["c6"] == "met_formulation_only"
+    assert convention_hits("chlorothalonil", lists, ids)["c5"] == "not_met_on_source"
+
+
+def test_every_alias_points_at_a_real_list_row():
+    al = pd.read_csv(ROOT / "data" / "convention_aliases.csv")
+    rows = set(zip(REAL["convention"], REAL["substance"]))
+    assert all((c, sub) in rows for c, sub in zip(al["convention"], al["substance"]))
+
+
+def test_tributyltin_entry_is_listed():
+    assert REAL["substance"].str.contains("tributyltin", case=False).any()

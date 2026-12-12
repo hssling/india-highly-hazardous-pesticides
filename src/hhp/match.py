@@ -36,15 +36,29 @@ def match_actives(keys, ids, curated, sources):
     return pd.DataFrame(rows, columns=["active_key", "source_id", "status", "locator", "values"])
 
 
-def hazard_table(universe, study25_hazard, new_matches):
+def study25_key_map(keys, synonyms, study25_keys):
+    """Universe key -> study 25 key: itself if study 25 has it, else its parent (a salt maps to its parent active)."""
+    parent = dict(zip(synonyms["iso_name"].str.lower(), synonyms["parent_for_mrl"].str.lower()))
+    out = {}
+    for key in keys:
+        if key in study25_keys:
+            out[key] = key
+        elif parent.get(key) in study25_keys:
+            out[key] = parent[key]
+    return out
+
+
+def hazard_table(universe, study25_hazard, new_matches, key_map=None):
     """One row per active in the universe: study 25 rows unchanged, other rows built from the new matches."""
     old = study25_hazard.set_index("pesticide_key")
+    key_map = {k: k for k in old.index} if key_map is None else key_map
     rows = []
     for key in universe["active_key"]:
-        if key in old.index:
+        if key in key_map:
+            src = key_map[key]
             rows.append({"active_key": key, "origin": "study25",
-                         **{c: old.loc[key, c] for c in HAZARD_COLUMNS},
-                         "n_sources_assessed": int(old.loc[key, "n_sources_assessed"])})
+                         **{c: old.loc[src, c] for c in HAZARD_COLUMNS},
+                         "n_sources_assessed": int(old.loc[src, "n_sources_assessed"])})
             continue
         got = new_matches[(new_matches["active_key"] == key) & new_matches["status"].isin(["resolved", "curated"])]
         row = {"active_key": key, "origin": "new", "n_sources_assessed": len(got),
