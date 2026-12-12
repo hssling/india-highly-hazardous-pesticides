@@ -15,7 +15,7 @@ FIELDS = ["source_id", "title", "url", "file", "sha256", "accessed", "status", "
 TODAY = "2026-12-12"
 COPIES = {
     "study24": (CODE / "india-pesticide-label-mrl-census", "v1.0.2",
-                ["registered_pesticides.csv", "banned_pesticides.csv", "pesticide_synonyms.csv"]),
+                ["registered_pesticides.csv", "banned_pesticides.csv", "pesticide_synonyms.csv", "census_pairs.csv"]),
     "study25": (CODE / "india-pesticide-mrl-priority", "v1.0.0",
                 ["pesticide_hazard.csv", "pesticide_source_matches.csv", "pesticide_ids.csv"]),
 }
@@ -62,7 +62,7 @@ def main():
         out = ROOT / "data" / folder
         out.mkdir(exist_ok=True)
         for name in names:
-            blob = subprocess.run(["git", "-C", str(repo), "show", f"{tag}:data/{name}"], capture_output=True,
+            blob = subprocess.run(["git", "-C", str(repo), "show", f"{tag}:{'outputs' if name == 'census_pairs.csv' else 'data'}/{name}"], capture_output=True,
                                   check=True).stdout.replace(b"\r\n", b"\n")
             (out / name).write_bytes(blob)
         with open(out / "MANIFEST.csv", "w", encoding="utf-8", newline="") as fh:

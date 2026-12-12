@@ -1,0 +1,83 @@
+active_key,status,on_registered,criteria_met,eu_status,use_group,census_key,parent_shared,n_crops,n_food_pairs,n_pairs_no_limit
+"2,4,5-t",refused,False,c6,Not approved,not in census,,False,0,0,0
+2-methoxyethylmercury chloride,banned,False,c6,unknown,not in census,,False,0,0,0
+abamectin,registered,True,c1,Approved,insecticide,abamectin,False,7,7,5
+alachlor,banned,False,c6,Not approved,not in census,alachlor,False,0,0,0
+aldicarb,banned,False,"c1, c6",Not approved,not in census,,False,0,0,0
+aldrin,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
+azinphos-ethyl,refused,False,c1,unknown,not in census,,False,0,0,0
+azinphos-methyl,refused,False,"c1, c6",Not approved,not in census,,False,0,0,0
+benomyl,banned,False,"c3, c4",Not approved,not in census,benomyl,False,0,0,0
+beta-cyfluthrin,registered,True,c1,Not approved,insecticide,beta-cyfluthrin,False,8,8,5
+binapacryl,refused,False,"c4, c6",Not approved,not in census,,False,0,0,0
+brodifacoum,registered,True,"c1, c4",Not approved,insecticide,brodifacoum,False,0,0,0
+bromadiolone,registered,True,"c1, c4",Not approved,insecticide,bromadiolone,False,6,6,6
+calcium arsenate,refused,False,c1,unknown,not in census,,False,0,0,0
+calcium cyanide,banned,False,c1,unknown,not in census,,False,0,0,0
+camphechlor,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
+captafol,restricted_registered,False,"c1, c2, c6",Not approved,not in census,,False,0,0,0
+carbendazim,registered,True,"c3, c4",Not approved,fungicide,carbendazim,False,27,27,1
+carbofuran,restricted_registered,True,"c1, c6",Not approved,insecticide,carbofuran,False,24,24,1
+carbosulfan,registered,True,c6,Not approved,insecticide,carbosulfan,False,5,5,3
+chlorbenzilate,banned,False,c6,unknown,not in census,,False,0,0,0
+chlordane,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
+chlorfenvinphos,banned,False,c1,Not approved,not in census,,False,0,0,0
+chlorpyrifos,restricted_registered,True,c5,Not approved,insecticide,chlorpyrifos,False,14,14,3
+coumatetralyl,registered,True,"c1, c4",Not approved,insecticide,coumatetralyl,False,0,0,0
+cyfluthrin,registered,True,c1,Not approved,insecticide,cyfluthrin,False,0,0,0
+cyproconazole,registered,True,c4,Not approved,fungicide,cyproconazole,False,9,9,9
+ddt,restricted_registered,True,"c5, c6",Not approved,insecticide,ddt,False,0,0,0
+dichlorvos,banned,False,c1,Not approved,not in census,dichlorvos,False,0,0,0
+dicofol,banned,False,c5,Not approved,not in census,dicofol,False,0,0,0
+dicrotophos,refused,False,c1,Not approved,not in census,,False,0,0,0
+dieldrin,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
+dimethomorph,registered,True,c4,Not approved,fungicide,dimethomorph,False,4,4,0
+dinocap,banned,False,c4,Not approved,fungicide,dinocap,False,1,1,0
+disulfoton,refused,False,c1,Not approved,not in census,,False,0,0,0
+diuron,registered,True,c2,Not approved,herbicide,diuron,False,6,6,0
+edifenphos,registered,True,c1,Not approved,fungicide,edifenphos,False,1,1,0
+endosulfan,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
+endrin,banned,False,c5,Not approved,not in census,,False,0,0,0
+epn,refused,False,c1,Not approved,not in census,,False,0,0,0
+epoxiconazole,registered,True,c4,Not approved,fungicide,epoxiconazole,False,8,8,2
+ethylene dibromide,banned,False,"c2, c6",unknown,not in census,,False,0,0,0
+ethylene dichloride,registered,True,"c2, c6",Not approved,insecticide,ethylene dichloride,False,1,1,1
+ethylmercury chloride,banned,False,c6,unknown,not in census,,False,0,0,0
+flocoumafen,registered,True,"c1, c4",Not approved,insecticide,flocoumafen,False,3,3,3
+flurochloridone,registered,True,c4,Approved,not in census,,False,0,0,0
+flusilazole,registered,True,c4,Not approved,fungicide,flusilazole,False,4,4,0
+glufosinate-ammonium,registered,True,c4,Not approved,herbicide,glufosinate-ammonium,False,3,3,1
+halosulfuron-methyl,registered,True,c4,Approved,herbicide,halosulfuron-methyl,False,3,3,0
+hch,banned,False,c6,unknown,not in census,,False,0,0,0
+heptachlor,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
+isopyrazam,registered,True,c4,Not approved,fungicide,isopyrazam,False,1,1,1
+lead arsenate,refused,False,c1,unknown,not in census,,False,0,0,0
+lindane,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
+linuron,banned,False,c4,Not approved,not in census,linuron,False,0,0,0
+mancozeb,restricted_registered,True,c4,Not approved,fungicide,mancozeb,False,30,30,3
+methomyl,banned,False,c1,Not approved,not in census,methomyl,False,0,0,0
+methyl bromide,restricted_registered,True,c7,Not approved,insecticide,methyl bromide,False,5,5,5
+mevinphos,refused,False,c1,Not approved,not in census,,False,0,0,0
+monocrotophos,restricted_registered,True,"c1, c6",Not approved,insecticide,monocrotophos,False,1,1,0
+nicotine,banned_formulation_only,False,c1,Not approved,not in census,,False,0,0,0
+nitrobenzene,registered,True,c4,unknown,pgr,nitrobenzene,False,2,2,2
+nitrofen,banned,False,"c2, c4",Not approved,not in census,,False,0,0,0
+oxydemeton-methyl,registered,True,c1,Not approved,insecticide,oxydemeton-methyl,False,17,17,12
+parathion,banned,False,"c1, c6",Not approved,not in census,,False,0,0,0
+parathion-methyl,banned,False,c1,Not approved,not in census,parathion-methyl,False,0,0,0
+pentachlorophenol,banned,False,"c1, c5, c6",Not approved,not in census,,False,0,0,0
+phenylmercury acetate,banned,False,"c1, c6",unknown,not in census,,False,0,0,0
+phorate,banned,False,"c1, c6",Not approved,not in census,phorate,False,0,0,0
+phosphamidon,banned,False,c1,Not approved,not in census,,False,0,0,0
+propetamphos,registered,True,c1,Not approved,insecticide,propetamphos,False,0,0,0
+propiconazole,registered,True,c4,Not approved,fungicide,propiconazole,False,11,11,6
+sodium cyanide,banned,False,c1,unknown,not in census,,False,0,0,0
+thiacloprid,registered,True,c4,Not approved,insecticide,thiacloprid,False,7,7,0
+thiometon,banned,False,c1,Not approved,not in census,thiometon,False,0,0,0
+triazophos,banned,False,c1,Not approved,not in census,triazophos,False,0,0,0
+trichlorfon,banned,False,c6,Not approved,not in census,trichlorfon,False,0,0,0
+tridemorph,banned,False,c4,Not approved,not in census,tridemorph,False,0,0,0
+triflumizole,registered,True,c4,Not approved,fungicide,triflumizole,False,1,1,1
+vamidothion,refused,False,c1,Not approved,not in census,,False,0,0,0
+warfarin,withdrawn,False,"c1, c4",unknown,not in census,,False,0,0,0
+zinc phosphide,registered,True,c1,Approved,insecticide,zinc phosphide,False,0,0,0

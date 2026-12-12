@@ -15,7 +15,8 @@ def _manifest(folder):
 
 def test_copies_match_manifest():
     s24, s25 = _manifest("study24"), _manifest("study25")
-    assert {r["file"] for r in s24} == {"registered_pesticides.csv", "banned_pesticides.csv", "pesticide_synonyms.csv"}
+    assert {r["file"] for r in s24} == {"registered_pesticides.csv", "banned_pesticides.csv", "pesticide_synonyms.csv",
+                                  "census_pairs.csv"}
     assert {r["file"] for r in s25} == {"pesticide_hazard.csv", "pesticide_source_matches.csv", "pesticide_ids.csv"}
     assert {r["tag"] for r in s24} == {"v1.0.2"} and {r["tag"] for r in s25} == {"v1.0.0"}
     for folder, rows in (("study24", s24), ("study25", s25)):
