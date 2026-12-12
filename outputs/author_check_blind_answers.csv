@@ -1,0 +1,61 @@
+active_key,criterion,state,locator,note
+dieldrin,c5,met,stockholm_pops.html Annex A list,Annex A
+tebufenpyrad,c2,not_met_on_source,echa_annex_vi.xlsx ATP23 row 3637 (Index 616-210-00-6),ECHA entry has no Carc.; also in WHO (class II)
+triacontanol,c2,not_matched,absent,"not found in ECHA ATP23 or WHO 2019 by name or CAS 593-50-0 (ECHA ""branched triacontane"" reaction mass is a different substance)"
+nitrobenzene,c4,met,echa_annex_vi.xlsx ATP23 row 2460 (Index 609-003-00-7),"Repr. 1B (also Carc. 2); not a WHO-listed pesticide, ECHA match only"
+fosetyl-aluminium,c1,not_met_on_source,"who_hazard_2019.pdf PDF p.57 (Table 5, line ""Fosetyl-aluminium"")",WHO class U
+phosphamidon,c6,met_formulation_only,rotterdam_convention_text_2025.pdf PDF p.33 Annex III (severely hazardous pesticide formulation),soluble liquid formulations >1000 g a.i./L only
+camphechlor,c5,met,stockholm_pops.html Annex A list (Toxaphene),Camphechlor = toxaphene; Annex A
+nitrofen,c4,met,echa_annex_vi.xlsx ATP23 row 2496 (Index 609-040-00-9),Carc. 1B and Repr. 1B
+lufenuron,c2,not_met_on_source,echa_annex_vi.xlsx ATP23 row 3484 (Index 616-050-00-7),ECHA entry has no Carc.
+aldrin,c5,met,stockholm_pops.html Annex A list,Annex A
+acifluorfen-sodium,c7,not_met_on_source,absent from Annex E (only methyl bromide listed),
+fenthion,c6,met_formulation_only,rotterdam_convention_text_2025.pdf PDF p.32 Annex III (severely hazardous pesticide formulation),ULV formulations >=640 g a.i./L only
+triflumizole,c4,met,echa_annex_vi.xlsx ATP23 row 2999 (Index 612-289-00-6),Repr. 1B
+isopyrazam,c4,met,echa_annex_vi.xlsx ATP23 row 3665 (Index 616-240-00-X),Repr. 1B (reaction mass entry)
+sodium cyanide,c3,not_met_on_source,echa_annex_vi.xlsx ATP23 row 42 (Index 006-007-00-5),"ECHA generic entry ""salts of hydrogen cyanide..."" (no Muta.); WHO lists sodium cyanide class Ib: who_hazard_2019.pdf PDF p.29 (Table 2, line ""Sodium cyanide [C]"")"
+flurochloridone,c4,met,echa_annex_vi.xlsx ATP23 row 3340 (Index 613-334-00-2),Repr. 1B
+heptachlor,c5,met,stockholm_pops.html Annex A list,Annex A
+phenylmercury acetate,c1,met,"who_hazard_2019.pdf PDF p.26 (Table 1, line ""Phenylmercury acetate [ISO]"")",WHO class Ia
+binapacryl,c4,met,echa_annex_vi.xlsx ATP23 row 2480 (Index 609-024-00-1),Repr. 1B
+chlorpyrifos,c5,met,stockholm_pops.html Annex A list,Annex A
+monocrotophos,c6,met,rotterdam_convention_text_2025.pdf PDF p.32 Annex III,"own entry, CAS 6923-22-4"
+isoproturon,c4,not_met_on_source,echa_annex_vi.xlsx ATP23 row 78 (Index 006-044-00-7),"ECHA has Carc. 2 only, no Repr."
+copper acetoarsenite,c2,not_met_on_source,"who_hazard_2019.pdf PDF p.29 (Table 2, line ""Paris green [C]"")","Recognised as Paris green (copper acetoarsenite, CAS 12002-03-8; WHO class O); no own ECHA entry, only generic echa_annex_vi.xlsx ATP23 row 738 (Index 033-002-00-5) (arsenic compounds, no Carc.)"
+methyl bromide,c7,met,montreal_handbook_2020.pdf PDF p.52 Annex E Group I,"CH3Br methyl bromide, ODP 0.6"
+pyrifluquinazon,c3,not_matched,absent,not found in ECHA ATP23 or WHO 2019 by name or CAS 337458-27-2
+"1,3-dichloropropene",c2,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1006 (Index 602-030-00-5),ECHA entry has no Carc. 1A/1B on this sheet; also WHO Table 8 (fumigant)
+phorate,c6,met,rotterdam_convention_text_2025.pdf PDF p.32 Annex III,"own entry, CAS 298-02-2"
+chlorbenzilate,c5,not_met_on_source,absent from Annex A/B list,not listed
+"2,4-d-ethyl",c2,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1930 (Index 607-308-00-X),"Recognised as an ester of 2,4-D (ECHA generic ""esters of 2,4-D"", no Carc.); WHO lists 2,4-D (class II)"
+carbosulfan,c1,not_met_on_source,"who_hazard_2019.pdf PDF p.32 (Table 3, line ""Carbosulfan [ISO]"")",WHO class II
+endrin,c5,met,stockholm_pops.html Annex A list,Annex A
+parathion-methyl,c1,met,"who_hazard_2019.pdf PDF p.26 (Table 1, line ""Parathion-methyl [ISO]"")","WHO class Ia (name index also has a stray entry ""Methyl-parathion, see Parathion-methyl"" printed as lb, apparently an index typo; Table 1 and Parathion-methyl index line both give Ia)"
+pentachlorophenol,c6,met,rotterdam_convention_text_2025.pdf PDF p.32 Annex III,"own entry ""Pentachlorophenol and its salts and esters"""
+mesotrione,c2,not_met_on_source,echa_annex_vi.xlsx ATP23 row 2520 (Index 609-064-00-X),"ECHA has Repr. 2 only, no Carc."
+carbofuran,c1,met,"who_hazard_2019.pdf PDF p.27 (Table 2, line ""Carbofuran [ISO]"")",WHO class Ib
+"2,4-d-sodium",c3,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1667 (Index 607-040-00-3),"Recognised as a salt of 2,4-D (ECHA generic ""salts of 2,4-D"", no Muta.); WHO lists 2,4-D"
+leptophos,c1,not_met_on_source,"who_hazard_2019.pdf PDF p.65 (Table 6, line ""Leptophos"")",WHO class O (obsolete)
+nitrofen,c1,not_met_on_source,"who_hazard_2019.pdf PDF p.49 (Table 4, line ""Nitrofen [ISO]"")",WHO class III
+calcium cyanide,c1,met,"who_hazard_2019.pdf PDF p.25 (Table 1, line ""Calcium cyanide [C]"")",WHO class Ia
+ferbam,c1,not_met_on_source,"who_hazard_2019.pdf PDF p.56 (Table 5, line ""Ferbam [ISO]"")",WHO class U
+polyoxorim-zinc,c3,not_matched,absent,not found in ECHA ATP23 or WHO 2019 under polyoxorim/polyoxin or CAS 22976-86-9
+ethylene dichloride,c5,not_met_on_source,absent from Annex A/B list,not listed
+flupyrimin,c3,not_matched,absent,not found in ECHA ATP23 or WHO 2019
+quinclorac,c6,not_met_on_source,absent,not listed
+gibberellic acid,c2,not_met_on_source,"who_hazard_2019.pdf PDF p.57 (Table 5, line ""Gibberellic acid"")",In WHO (class U); not found in ECHA Annex VI
+carbosulfan,c6,met,rotterdam_convention_text_2025.pdf PDF p.31 Annex III,"own entry, CAS 55285-14-8"
+parathion-methyl,c6,met_formulation_only,"rotterdam_convention_text_2025.pdf PDF p.33 Annex III (severely hazardous pesticide formulation, ""Methyl-parathion"")","only EC >=19.5% and dusts >=1.5%; the separate ""Parathion"" entry (CAS 56-38-2) is ethyl parathion, not methyl"
+"2,4-d-sodium",c4,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1667 (Index 607-040-00-3),"Recognised as a salt of 2,4-D (ECHA generic ""salts of 2,4-D"", no Repr.); WHO lists 2,4-D"
+oxadiazon,c1,not_met_on_source,"who_hazard_2019.pdf PDF p.59 (Table 5, line ""Oxadiazon [ISO]"")",WHO class U
+magnesium phosphide,c3,not_met_on_source,echa_annex_vi.xlsx ATP23 row 263 (Index 015-005-00-3),ECHA entry has no Muta.; also WHO Table 8 (fumigant)
+bromadiolone,c4,met,echa_annex_vi.xlsx ATP23 row 2326 (Index 607-716-00-8),Repr. 1B
+aclonifen,c3,not_met_on_source,echa_annex_vi.xlsx ATP23 row 2839 (Index 612-120-00-6),"ECHA entry Carc. 2 only, no Muta."
+endosulfan,c6,met,rotterdam_convention_text_2025.pdf PDF p.32 Annex III,"own entry, CAS 115-29-7"
+forchlorfenuron,c3,not_met_on_source,echa_annex_vi.xlsx ATP23 row 3261 (Index 613-254-00-8),"ECHA entry Carc. 2 only, no Muta."
+flusilazole,c4,met,echa_annex_vi.xlsx ATP23 row 225 (Index 014-017-00-6),Repr. 1B (also Carc. 2)
+brodifacoum,c1,met,"who_hazard_2019.pdf PDF p.25 (Table 1, line ""Brodifacoum [ISO]"")",WHO class Ia
+bistrifluron,c2,not_matched,absent,not found in ECHA ATP23 or WHO 2019 by name or CAS 201593-84-2
+butachlor,c3,not_met_on_source,"who_hazard_2019.pdf PDF p.45 (Table 4, line ""Butachlor"")",In WHO (class III); not found in ECHA Annex VI
+oxydemeton-methyl,c1,met,"who_hazard_2019.pdf PDF p.29 (Table 2, line ""Oxydemeton-methyl [ISO]"")",WHO class Ib
+prochloraz,c6,not_met_on_source,absent,not listed

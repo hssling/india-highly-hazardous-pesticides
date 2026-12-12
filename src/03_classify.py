@@ -10,6 +10,7 @@ import pandas as pd
 from hhp.classify import classify_all
 from hhp.match import hazard_table, match_actives, study25_key_map
 from hhp.readers import echa_clp_records, who_records
+from hhp.sources_ext import eu_cas_ids, who_extra_records, with_alternatives
 
 ROOT = Path(__file__).resolve().parents[1]
 D, RAW, OUT = ROOT / "data", ROOT / "data_raw", ROOT / "outputs"
@@ -23,13 +24,14 @@ def main():
     ids = pd.read_csv(D / "study25" / "pesticide_ids.csv")
     km = study25_key_map(universe["active_key"], syn, set(old["pesticide_key"]))
     new_keys = [k for k, kind in zip(universe["active_key"], universe["kind"]) if k not in km and kind != "biological"]
-    sources = {"who_hazard_2019": who_records(RAW / "who_hazard_2019.pdf"),
-               "echa_annex_vi": echa_clp_records(RAW / "echa_annex_vi.xlsx")}
+    ids_eu = pd.concat([ids, eu_cas_ids(new_keys, RAW / "eu_active_substances.jsonl")], ignore_index=True)  # DEV-4
+    sources = {"who_hazard_2019": who_records(RAW / "who_hazard_2019.pdf") + who_extra_records(RAW / "who_hazard_2019.pdf"),
+               "echa_annex_vi": with_alternatives(echa_clp_records(RAW / "echa_annex_vi.xlsx"))}
     curated = pd.read_csv(D / "curated_matches.csv")
     matches = match_actives(new_keys, ids, curated, sources)
     hazard = hazard_table(universe, old, matches, key_map=km)
     lists = pd.read_csv(D / "convention_lists.csv", dtype=str, keep_default_na=False)
-    cls = classify_all(universe.assign(on_registered=universe["on_registered"].astype(str) == "True"), hazard, ids,
+    cls = classify_all(universe.assign(on_registered=universe["on_registered"].astype(str) == "True"), hazard, ids_eu,
                        lists)
     OUT.mkdir(exist_ok=True)
     hazard.to_csv(OUT / "hazard_table.csv", index=False)

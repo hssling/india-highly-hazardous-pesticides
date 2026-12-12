@@ -1,11 +1,11 @@
 active_key,origin,status,kind,on_registered,banned_category,c1,c2,c3,c4,c5,c6,c7,n_met,in_main_set,met_formulation_only_c6,sources
-"1,3-dichloropropene",new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+"1,3-dichloropropene",new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 1-methylcyclopropene,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 1-naphthylacetic acid,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-"2,4,5-t",new,refused,active,False,refused,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,1,True,False,rotterdam:Annex III
+"2,4,5-t",new,refused,active,False,refused,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,1,True,False,rotterdam:Annex III
 "2,4-d",new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-"2,4-d-ethyl",new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-"2,4-d-sodium",new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+"2,4-d-ethyl",new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+"2,4-d-sodium",new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 2-methoxyethylmercury chloride,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,1,True,False,rotterdam:Annex III
 6-benzyladenine,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 abamectin,study25,registered,active,True,,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
@@ -18,7 +18,7 @@ acynonapyr,study25,registered,active,True,,not_classified,not_matched,not_matche
 afidopyropen,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 alachlor,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,1,True,False,rotterdam:Annex III
 aldicarb,new,banned,active,False,banned,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,2,True,False,who_hazard_2019; rotterdam:Annex III
-aldrin,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
+aldrin,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
 allethrin,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 alpha-cypermethrin,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 aluminium phosphide,study25,restricted_registered,active,True,restricted,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -41,7 +41,7 @@ bacillus subtilis,new,registered,biological,True,,not_classified,not_classified,
 bacillus thuringiensis var. galleriae,new,registered,biological,True,,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,0,False,False,
 bacillus thuringiensis var. israelensis,new,registered,biological,True,,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,0,False,False,
 bacillus thuringiensis var. kurstaki,new,registered,biological,True,,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,0,False,False,
-barium carbonate,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+barium carbonate,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 beauveria bassiana,new,registered,biological,True,,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,0,False,False,
 beflubutamid,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 benalaxyl,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -55,7 +55,7 @@ benzpyrimoxan,study25,registered,active,True,,not_classified,not_met_on_source,n
 beta-cyfluthrin,study25,registered,active,True,,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
 bifenazate,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 bifenthrin,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-binapacryl,new,refused,active,False,refused,not_classified,not_met_on_source,not_met_on_source,met,not_met_on_source,met,not_met_on_source,2,True,False,echa_annex_vi; rotterdam:Annex III
+binapacryl,new,refused,active,False,refused,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,met,not_met_on_source,2,True,False,echa_annex_vi; rotterdam:Annex III
 bioallethrin,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 bispyribac-sodium,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 bistrifluron,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -70,13 +70,13 @@ buprofezin,new,registered,active,True,,not_met_on_source,not_met_on_source,not_m
 butachlor,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 calcium arsenate,new,refused,active,False,refused,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
 calcium cyanide,new,banned,active,False,banned,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
-camphechlor,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
+camphechlor,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
 captafol,new,restricted_registered,active,False,banned_formulation;restricted,met,met,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,3,True,False,who_hazard_2019; echa_annex_vi; rotterdam:Annex III
 captan,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 carbaryl,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 carbendazim,study25,registered,active,True,,not_met_on_source,not_met_on_source,met,met,not_met_on_source,not_met_on_source,not_met_on_source,2,True,False,echa_annex_vi
 carbofuran,study25,restricted_registered,active,True,restricted,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,2,True,False,who_hazard_2019; rotterdam:Annex III
-carbophenothion,new,refused,active,False,refused,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+carbophenothion,new,refused,active,False,refused,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 carbosulfan,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,1,True,False,rotterdam:Annex III
 carboxin,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 carfentrazone-ethyl,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -95,18 +95,18 @@ chlorothalonil,study25,registered,active,True,,not_met_on_source,not_met_on_sour
 chlorpropham,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 chlorpyrifos,study25,restricted_registered,active,True,restricted,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,1,True,False,stockholm:Annex A
 chlorpyrifos-methyl,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-chromafenozide,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+chromafenozide,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 cinmethylin,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 clethodim,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 clodinafop-propargyl,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 clomazone,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 clothianidin,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-copper acetoarsenite,new,banned,active,False,banned,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+copper acetoarsenite,new,banned,active,False,banned,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
 copper hydroxide,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 copper oxychloride,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 copper sulfate,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 copper sulfate tribasic,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-coumachlor,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+coumachlor,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 coumatetralyl,new,registered,active,True,,met,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,not_met_on_source,2,True,False,who_hazard_2019; echa_annex_vi
 cuprous oxide,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 cyanamide,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -130,7 +130,7 @@ ddt,new,restricted_registered,active,True,restricted,not_met_on_source,not_met_o
 deltamethrin,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 diafenthiuron,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 diazinon,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-dibromochloropropane,new,banned,active,False,banned,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+dibromochloropropane,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 dicamba,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 dichlormate,new,withdrawn,active,False,withdrawn,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 dichlorvos,new,banned,active,False,banned;banned_formulation,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
@@ -138,7 +138,7 @@ diclofop-methyl,new,registered,active,True,,not_classified,not_met_on_source,not
 diclosulam,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 dicofol,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,1,True,False,stockholm:Annex A
 dicrotophos,new,refused,active,False,refused,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
-dieldrin,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
+dieldrin,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
 difenoconazole,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 diflovidazin,study25,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 diflubenzuron,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -156,7 +156,7 @@ dodine,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_o
 edifenphos,new,registered,active,True,,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
 emamectin benzoate,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 endosulfan,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
-endrin,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,1,True,False,stockholm:Annex A
+endrin,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,1,True,False,stockholm:Annex A
 epn,new,refused,active,False,refused,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
 epoxiconazole,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,echa_annex_vi
 ethalfluralin,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -192,7 +192,7 @@ flometoquin,study25,registered,active,True,,not_classified,not_matched,not_match
 flonicamid,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 florasulam,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 florpyrauxifen-benzyl,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-fluazaindolizine,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+fluazaindolizine,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 fluazifop-p-butyl,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 flubendiamide,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 flucetosulfuron,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -231,7 +231,7 @@ halosulfuron-methyl,new,registered,active,True,,not_classified,not_met_on_source
 haloxyfop-p-methyl,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 hch,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,1,True,False,rotterdam:Annex III
 helicoverpa armigera nucleopolyhedrovirus,new,registered,biological,True,,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,0,False,False,
-heptachlor,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
+heptachlor,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
 hexaconazole,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 hexazinone,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 hexythiazox,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -245,7 +245,7 @@ imiprothrin,new,registered,active,True,,not_met_on_source,not_met_on_source,not_
 indaziflam,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 indoxacarb,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 inpyrfluxam,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-iodosulfuron-methyl-sodium,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+iodosulfuron-methyl-sodium,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 ipfencarbazone,study25,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 ipflufenoquin,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 iprobenfos,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -261,19 +261,19 @@ kresoxim-methyl,study25,registered,active,True,,not_met_on_source,not_met_on_sou
 lambda-cyhalothrin,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 lead arsenate,new,refused,active,False,refused,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
 lecanicillium lecanii,new,registered,biological,True,,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,0,False,False,
-leptophos,new,refused,active,False,refused,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+leptophos,new,refused,active,False,refused,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 lime sulfur,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 lindane,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,met,met,not_met_on_source,2,True,False,rotterdam:Annex III; stockholm:Annex A
 linuron,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,echa_annex_vi
 lufenuron,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-magnesium phosphide,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+magnesium phosphide,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 malathion,new,restricted_registered,active,True,restricted,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 maleic hydrazide,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 mancozeb,study25,restricted_registered,active,True,restricted,not_met_on_source,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,echa_annex_vi
 mandipropamid,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 mcpa,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 mefentrifluconazole,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-menazon,new,banned,active,False,banned,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+menazon,new,banned,active,False,banned,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 mephosfolan,new,refused,active,False,refused,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 mepiquat chloride,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 meptyldinocap,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -308,7 +308,7 @@ nitenpyram,study25,registered,active,True,,not_met_on_source,not_met_on_source,n
 nitrobenzene,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,met,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,echa_annex_vi
 nitrofen,new,banned,active,False,banned,not_met_on_source,met,not_met_on_source,met,not_met_on_source,not_met_on_source,not_met_on_source,2,True,False,echa_annex_vi
 novaluron,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-orthosulfamuron,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+orthosulfamuron,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 oxadiargyl,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 oxadiazon,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 oxathiapiprolin,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
@@ -375,16 +375,16 @@ quintozene,new,banned,active,False,banned,not_met_on_source,not_met_on_source,no
 quizalofop-ethyl,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 quizalofop-p-tefuryl,new,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 renofluthrin,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-s-bioallethrin,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+s-bioallethrin,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 saflufenacil,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 sedaxane,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 simazine,new,withdrawn,active,False,withdrawn,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 sodium cyanide,new,banned,active,False,banned,met,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,1,True,False,who_hazard_2019
 sodium methanearsonate,new,banned,active,False,banned,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-sodium p-nitrophenolate,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+sodium p-nitrophenolate,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 spinetoram,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 spinosad,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
-spiromesifen,new,registered,active,True,,not_classified,not_matched,not_matched,not_matched,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
+spiromesifen,new,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 spiropidion,study25,registered,active,True,,not_classified,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 spirotetramat,study25,registered,active,True,,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,not_met_on_source,0,False,False,
 spodoptera litura nucleopolyhedrovirus,new,registered,biological,True,,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,not_classified,0,False,False,

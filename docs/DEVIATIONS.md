@@ -26,3 +26,20 @@ Results seen: yes. The analysis plan lists "count of actives meeting criteria by
 only for actives in the study 24 census; most banned actives are not in it, so a use-group axis would put most of the figure
 in "not in census". Fig. 2 instead shows the count of actives meeting each criterion, stacked by status group; Table 2 keeps
 the use group for registered actives. No rule or count changes.
+
+## DEV-4 (12 December 2026): source-reading rules extended after the independent check of 60 cells
+
+Results seen: yes. An independent AI re-reading (Claude Sonnet 5.5, without our results) of 60 sampled cells from the archived
+documents disagreed with 8 (13%). Six had one cause: the readers copied from study 25 missed names that the sources do hold.
+(1) WHO Table 6 (obsolete active ingredients, class O) and Table 8 (fumigants, not classified by WHO class) were not read; they
+are now read (`src/hhp/sources_ext.py`); class O is "not met" for criterion 1 and a fumigant is "not classified" for it. (2) ECHA
+entries that list alternative names after ";" or on separate numbered lines were matched only by their first name; each
+alternative is now an exact-match alias. (3) Five curated matches were added (`data/curated_matches.csv`): ECHA's generic
+entries for esters and salts of 2,4-D with WHO's 2,4-D for 2,4-D-ethyl and 2,4-D-sodium, and WHO's "Paris green" (class Ib,
+PDF p. 29) for copper acetoarsenite. (4) For actives that study 25 did not cover, the CAS number from the archived EU export
+(exact name, one valid CAS only) now counts toward "identified"; it is not used to match sources, because isomer CAS numbers
+differ between sources (dicrotophos). Matching remains by exact CAS or exact name; nothing is fuzzy.
+Effect on results: copper acetoarsenite now meets criterion 1 (the main set is 83, not 82); 39 "not matched" cells became "not
+met on source", and 15 "not classified" became "not met on source". One residual disagreement (pyrifluquinazon, criterion 3) is
+a difference in the reader's instruction, not in the rule: the active is identified by its CAS number and ECHA has no entry,
+so "not met on source" stands. The reader also mislabelled Paris green as class O; WHO lists it as Ib (checked by hand).

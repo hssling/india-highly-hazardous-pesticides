@@ -17,7 +17,7 @@ def _blank(value):
 
 def criterion1(who_class):
     """Criterion 1: WHO 2019 hazard class Ia or Ib, read on the active ingredient."""
-    if _blank(who_class):
+    if _blank(who_class) or str(who_class).strip() == "FM":  # FM: fumigants are not classified by WHO class
         return "not_classified"
     return "met" if str(who_class).strip() in HIGH else "not_met_on_source"
 

@@ -23,6 +23,7 @@ chlorbenzilate,banned,False,c6,unknown,not in census,,False,0,0,0
 chlordane,banned,False,"c5, c6",Not approved,not in census,,False,0,0,0
 chlorfenvinphos,banned,False,c1,Not approved,not in census,,False,0,0,0
 chlorpyrifos,restricted_registered,True,c5,Not approved,insecticide,chlorpyrifos,False,14,14,3
+copper acetoarsenite,banned,False,c1,unknown,not in census,,False,0,0,0
 coumatetralyl,registered,True,"c1, c4",Not approved,insecticide,coumatetralyl,False,0,0,0
 cyfluthrin,registered,True,c1,Not approved,insecticide,cyfluthrin,False,0,0,0
 cyproconazole,registered,True,c4,Not approved,fungicide,cyproconazole,False,9,9,9

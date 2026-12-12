@@ -1,0 +1,9 @@
+active_key,criterion,state_ours,state_blind,locator,note
+leptophos,c1,not_classified,not_met_on_source,"who_hazard_2019.pdf PDF p.65 (Table 6, line ""Leptophos"")",WHO class O (obsolete)
+pyrifluquinazon,c3,not_met_on_source,not_matched,absent,not found in ECHA ATP23 or WHO 2019 by name or CAS 337458-27-2
+"2,4-d-ethyl",c2,not_matched,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1930 (Index 607-308-00-X),"Recognised as an ester of 2,4-D (ECHA generic ""esters of 2,4-D"", no Carc.); WHO lists 2,4-D (class II)"
+"1,3-dichloropropene",c2,not_matched,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1006 (Index 602-030-00-5),ECHA entry has no Carc. 1A/1B on this sheet; also WHO Table 8 (fumigant)
+magnesium phosphide,c3,not_matched,not_met_on_source,echa_annex_vi.xlsx ATP23 row 263 (Index 015-005-00-3),ECHA entry has no Muta.; also WHO Table 8 (fumigant)
+copper acetoarsenite,c2,not_matched,not_met_on_source,"who_hazard_2019.pdf PDF p.29 (Table 2, line ""Paris green [C]"")","Recognised as Paris green (copper acetoarsenite, CAS 12002-03-8; WHO class O); no own ECHA entry, only generic echa_annex_vi.xlsx ATP23 row 738 (Index 033-002-00-5) (arsenic compounds, no Carc.)"
+"2,4-d-sodium",c3,not_matched,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1667 (Index 607-040-00-3),"Recognised as a salt of 2,4-D (ECHA generic ""salts of 2,4-D"", no Muta.); WHO lists 2,4-D"
+"2,4-d-sodium",c4,not_matched,not_met_on_source,echa_annex_vi.xlsx ATP23 row 1667 (Index 607-040-00-3),"Recognised as a salt of 2,4-D (ECHA generic ""salts of 2,4-D"", no Repr.); WHO lists 2,4-D"

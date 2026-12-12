@@ -21,9 +21,14 @@ def main():
         ans = pd.read_csv(OUT / "author_check_blind_answers.csv", keep_default_na=False)
         res = compare_answers(key, ans)
         res["disagreements"].to_csv(OUT / "author_check_disagreements.csv", index=False)
-        pd.DataFrame([{"n_checked": res["n_checked"], "n_disagree": res["n_disagree"]}]).to_csv(
-            OUT / "author_check_summary.csv", index=False)
-        print(res["n_checked"], "checked;", res["n_disagree"], "disagree")
+        cls = pd.read_csv(OUT / "classification.csv", keep_default_na=False)
+        now = key[["active_key", "criterion"]].assign(state=[cls.set_index("active_key").at[a, c]
+                                                            for a, c in zip(key["active_key"], key["criterion"])])
+        after = compare_answers(now, ans)
+        after["disagreements"].to_csv(OUT / "author_check_disagreements_after_fixes.csv", index=False)
+        pd.DataFrame([{"n_checked": res["n_checked"], "n_disagree": res["n_disagree"],
+                       "n_disagree_after_fixes": after["n_disagree"]}]).to_csv(OUT / "author_check_summary.csv", index=False)
+        print(res["n_checked"], "checked;", res["n_disagree"], "disagree first pass;", after["n_disagree"], "after fixes")
         return
     cls = pd.read_csv(OUT / "classification.csv", keep_default_na=False)
     sample = draw_sample(cls)

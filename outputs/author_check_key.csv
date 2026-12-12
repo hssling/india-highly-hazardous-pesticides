@@ -1,0 +1,61 @@
+active_key,criterion,state
+calcium cyanide,c1,met
+phenylmercury acetate,c1,met
+parathion-methyl,c1,met
+brodifacoum,c1,met
+oxydemeton-methyl,c1,met
+carbofuran,c1,met
+leptophos,c1,not_classified
+ferbam,c1,not_met_on_source
+oxadiazon,c1,not_met_on_source
+carbosulfan,c1,not_met_on_source
+fosetyl-aluminium,c1,not_met_on_source
+nitrofen,c1,not_met_on_source
+triflumizole,c4,met
+isopyrazam,c4,met
+bromadiolone,c4,met
+nitrofen,c4,met
+binapacryl,c4,met
+nitrobenzene,c4,met
+flurochloridone,c4,met
+flusilazole,c4,met
+tebufenpyrad,c2,not_met_on_source
+lufenuron,c2,not_met_on_source
+isoproturon,c4,not_met_on_source
+forchlorfenuron,c3,not_met_on_source
+mesotrione,c2,not_met_on_source
+butachlor,c3,not_met_on_source
+gibberellic acid,c2,not_met_on_source
+sodium cyanide,c3,not_met_on_source
+aclonifen,c3,not_met_on_source
+pyrifluquinazon,c3,not_met_on_source
+aldrin,c5,met
+dieldrin,c5,met
+heptachlor,c5,met
+endrin,c5,met
+camphechlor,c5,met
+chlorpyrifos,c5,met
+chlorbenzilate,c5,not_met_on_source
+acifluorfen-sodium,c7,not_met_on_source
+ethylene dichloride,c5,not_met_on_source
+endosulfan,c6,met
+phorate,c6,met
+pentachlorophenol,c6,met
+carbosulfan,c6,met
+monocrotophos,c6,met
+phosphamidon,c6,met_formulation_only
+fenthion,c6,met_formulation_only
+parathion-methyl,c6,met_formulation_only
+prochloraz,c6,not_met_on_source
+quinclorac,c6,not_met_on_source
+methyl bromide,c7,met
+"2,4-d-ethyl",c2,not_matched
+"1,3-dichloropropene",c2,not_matched
+flupyrimin,c3,not_matched
+magnesium phosphide,c3,not_matched
+bistrifluron,c2,not_matched
+copper acetoarsenite,c2,not_matched
+"2,4-d-sodium",c3,not_matched
+"2,4-d-sodium",c4,not_matched
+polyoxorim-zinc,c3,not_matched
+triacontanol,c2,not_matched
