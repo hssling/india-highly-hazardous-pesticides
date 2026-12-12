@@ -1,0 +1,34 @@
+active_key,status,on_registered,criteria_met,eu_status,use_group,census_key,parent_shared,n_crops,n_food_pairs,n_pairs_no_limit,t_2024_25_single_rows,t_2024_25_all_rows
+carbendazim,registered,True,"c3, c4",Not approved,fungicide,carbendazim,False,27,27,1,643.453,681.935
+carbofuran,restricted_registered,True,"c1, c6",Not approved,insecticide,carbofuran,False,24,24,1,253.716,253.716
+monocrotophos,restricted_registered,True,"c1, c6",Not approved,insecticide,monocrotophos,False,1,1,0,119.0,119.0
+bromadiolone,registered,True,"c1, c4",Not approved,insecticide,bromadiolone,False,6,6,6,29.003,29.003
+brodifacoum,registered,True,"c1, c4",Not approved,insecticide,brodifacoum,False,0,0,0,0.0,0.0
+coumatetralyl,registered,True,"c1, c4",Not approved,insecticide,coumatetralyl,False,0,0,0,0.0,0.0
+ddt,restricted_registered,True,"c5, c6",Not approved,insecticide,ddt,False,0,0,0,0.0,0.0
+ethylene dichloride,registered,True,"c2, c6",Not approved,insecticide,ethylene dichloride,False,1,1,1,0.0,0.0
+flocoumafen,registered,True,"c1, c4",Not approved,insecticide,flocoumafen,False,3,3,3,0.0,0.0
+chlorpyrifos,restricted_registered,True,c5,Not approved,insecticide,chlorpyrifos,False,14,14,3,1515.556,1547.885
+mancozeb,restricted_registered,True,c4,Not approved,fungicide,mancozeb,False,30,30,3,739.351,781.525
+propiconazole,registered,True,c4,Not approved,fungicide,propiconazole,False,11,11,6,149.622,149.622
+zinc phosphide,registered,True,c1,Approved,insecticide,zinc phosphide,False,0,0,0,121.82100000000001,121.82100000000001
+methyl bromide,restricted_registered,True,c7,Not approved,insecticide,methyl bromide,False,5,5,5,66.08,66.08
+carbosulfan,registered,True,c6,Not approved,insecticide,carbosulfan,False,5,5,3,36.74,36.74
+diuron,registered,True,c2,Not approved,herbicide,diuron,False,6,6,0,25.84,25.84
+thiacloprid,registered,True,c4,Not approved,insecticide,thiacloprid,False,7,7,0,23.0,23.0
+halosulfuron-methyl,registered,True,c4,Approved,herbicide,halosulfuron-methyl,False,3,3,0,19.0,19.0
+beta-cyfluthrin,registered,True,c1,Not approved,insecticide,beta-cyfluthrin,False,8,8,5,11.731000000000002,11.854000000000001
+abamectin,registered,True,c1,Approved,insecticide,abamectin,False,7,7,5,5.001,5.001
+epoxiconazole,registered,True,c4,Not approved,fungicide,epoxiconazole,False,8,8,2,5.0,5.0
+dimethomorph,registered,True,c4,Not approved,fungicide,dimethomorph,False,4,4,0,2.979,2.979
+glufosinate-ammonium,registered,True,c4,Not approved,herbicide,glufosinate-ammonium,False,3,3,1,2.45,2.45
+flusilazole,registered,True,c4,Not approved,fungicide,flusilazole,False,4,4,0,2.0,2.0
+oxydemeton-methyl,registered,True,c1,Not approved,insecticide,oxydemeton-methyl,False,17,17,12,2.0,2.0
+cyfluthrin,registered,True,c1,Not approved,insecticide,cyfluthrin,False,0,0,0,0.0,0.0
+cyproconazole,registered,True,c4,Not approved,fungicide,cyproconazole,False,9,9,9,0.0,0.0
+edifenphos,registered,True,c1,Not approved,fungicide,edifenphos,False,1,1,0,0.0,0.0
+flurochloridone,registered,True,c4,Approved,not in census,,False,0,0,0,0.0,0.0
+isopyrazam,registered,True,c4,Not approved,fungicide,isopyrazam,False,1,1,1,0.0,0.0
+nitrobenzene,registered,True,c4,unknown,pgr,nitrobenzene,False,2,2,2,0.0,0.0
+propetamphos,registered,True,c1,Not approved,insecticide,propetamphos,False,0,0,0,0.0,0.0
+triflumizole,registered,True,c4,Not approved,fungicide,triflumizole,False,1,1,1,0.0,0.0

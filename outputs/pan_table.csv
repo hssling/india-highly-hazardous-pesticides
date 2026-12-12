@@ -1,0 +1,366 @@
+group,active_key
+both,abamectin
+both,alachlor
+both,aldicarb
+both,azinphos-ethyl
+both,azinphos-methyl
+both,benomyl
+both,beta-cyfluthrin
+both,brodifacoum
+both,bromadiolone
+both,calcium cyanide
+both,captafol
+both,carbendazim
+both,carbofuran
+both,carbosulfan
+both,chlordane
+both,chlorfenvinphos
+both,chlorpyrifos
+both,coumatetralyl
+both,cyfluthrin
+both,cyproconazole
+both,ddt
+both,dichlorvos
+both,dicofol
+both,dicrotophos
+both,dimethomorph
+both,dinocap
+both,disulfoton
+both,diuron
+both,edifenphos
+both,endosulfan
+both,epn
+both,epoxiconazole
+both,ethylene dibromide
+both,ethylene dichloride
+both,flocoumafen
+both,flusilazole
+both,glufosinate-ammonium
+both,halosulfuron-methyl
+both,isopyrazam
+both,lindane
+both,linuron
+both,mancozeb
+both,methomyl
+both,methyl bromide
+both,mevinphos
+both,monocrotophos
+both,nicotine
+both,nitrobenzene
+both,oxydemeton-methyl
+both,parathion
+both,parathion-methyl
+both,phorate
+both,phosphamidon
+both,propetamphos
+both,propiconazole
+both,sodium cyanide
+both,thiacloprid
+both,thiometon
+both,triazophos
+both,trichlorfon
+both,tridemorph
+both,triflumizole
+both,vamidothion
+both,warfarin
+both,zinc phosphide
+ours_only,"2,4,5-t"
+ours_only,2-methoxyethylmercury chloride
+ours_only,aldrin
+ours_only,binapacryl
+ours_only,calcium arsenate
+ours_only,camphechlor
+ours_only,chlorbenzilate
+ours_only,dieldrin
+ours_only,endrin
+ours_only,ethylmercury chloride
+ours_only,flurochloridone
+ours_only,hch
+ours_only,heptachlor
+ours_only,lead arsenate
+ours_only,nitrofen
+ours_only,pentachlorophenol
+ours_only,phenylmercury acetate
+pan_only,"2,4-d"
+pan_only,acephate
+pan_only,acifluorfen-sodium
+pan_only,alpha-cypermethrin
+pan_only,aluminium phosphide
+pan_only,amisulbrom
+pan_only,bendiocarb
+pan_only,benfuracarb
+pan_only,bifenthrin
+pan_only,broflanilide
+pan_only,buprofezin
+pan_only,butachlor
+pan_only,captan
+pan_only,carbaryl
+pan_only,chinomethionat
+pan_only,chlorantraniliprole
+pan_only,chlorfenapyr
+pan_only,chlorfluazuron
+pan_only,chlorothalonil
+pan_only,chlorpropham
+pan_only,chlorpyrifos-methyl
+pan_only,clothianidin
+pan_only,copper hydroxide
+pan_only,cyanamide
+pan_only,cymoxanil
+pan_only,cypermethrin
+pan_only,deltamethrin
+pan_only,diafenthiuron
+pan_only,diazinon
+pan_only,diclofop-methyl
+pan_only,dimethoate
+pan_only,dinotefuran
+pan_only,dodine
+pan_only,emamectin benzoate
+pan_only,ethion
+pan_only,ethiprole
+pan_only,etofenprox
+pan_only,fenazaquin
+pan_only,fenitrothion
+pan_only,fenpropathrin
+pan_only,fenpyroximate
+pan_only,fenthion
+pan_only,fentin acetate
+pan_only,fentin hydroxide
+pan_only,fenvalerate
+pan_only,ferbam
+pan_only,fipronil
+pan_only,flubendiamide
+pan_only,fludioxonil
+pan_only,flufenacet
+pan_only,flufenoxuron
+pan_only,flupyradifurone
+pan_only,fluthiacet-methyl
+pan_only,fluvalinate
+pan_only,forchlorfenuron
+pan_only,hexythiazox
+pan_only,imidacloprid
+pan_only,imiprothrin
+pan_only,indoxacarb
+pan_only,iprodione
+pan_only,iprovalicarb
+pan_only,kresoxim-methyl
+pan_only,lambda-cyhalothrin
+pan_only,lufenuron
+pan_only,magnesium phosphide
+pan_only,malathion
+pan_only,meptyldinocap
+pan_only,metaflumizone
+pan_only,methabenzthiazuron
+pan_only,metiram
+pan_only,metribuzin
+pan_only,nitenpyram
+pan_only,oxadiazon
+pan_only,oxyfluorfen
+pan_only,paraquat dichloride
+pan_only,pendimethalin
+pan_only,phenthoate
+pan_only,phosmet
+pan_only,pirimiphos-methyl
+pan_only,prallethrin
+pan_only,profenofos
+pan_only,propargite
+pan_only,propineb
+pan_only,propoxur
+pan_only,pymetrozine
+pan_only,pyraflufen-ethyl
+pan_only,pyrethrins
+pan_only,pyridaben
+pan_only,pyridalyl
+pan_only,quinalphos
+pan_only,quizalofop-p-tefuryl
+pan_only,simazine
+pan_only,spinetoram
+pan_only,spinosad
+pan_only,sulfoxaflor
+pan_only,tebuconazole
+pan_only,temephos
+pan_only,tetraconazole
+pan_only,thiamethoxam
+pan_only,thiodicarb
+pan_only,thiophanate-methyl
+pan_only,thiram
+pan_only,tolfenpyrad
+pan_only,tri-allate
+pan_only,trifluralin
+pan_only,validamycin
+pan_only,ziram
+pan_name_unmatched_in_universe,Acetochlor
+pan_name_unmatched_in_universe,Acibenzolar-S-methyl
+pan_name_unmatched_in_universe,Acrinathrin
+pan_name_unmatched_in_universe,Acrolein
+pan_name_unmatched_in_universe,Alanycarb
+pan_name_unmatched_in_universe,alpha-BHC; alpha-HCH
+pan_name_unmatched_in_universe,Alpha-chlorohydrin
+pan_name_unmatched_in_universe,Amitrole
+pan_name_unmatched_in_universe,Anthracene oil
+pan_name_unmatched_in_universe,Anthraquinone
+pan_name_unmatched_in_universe,Asulam
+pan_name_unmatched_in_universe,Azafenidin
+pan_name_unmatched_in_universe,Azamethiphos
+pan_name_unmatched_in_universe,Azocyclotin
+pan_name_unmatched_in_universe,Bensulide
+pan_name_unmatched_in_universe,Benthiavalicarb-
+pan_name_unmatched_in_universe,beta-HCH; beta-BCH
+pan_name_unmatched_in_universe,Bioresmethrin
+pan_name_unmatched_in_universe,Biphenyl; Diphenyl
+pan_name_unmatched_in_universe,Blasticidin-S
+pan_name_unmatched_in_universe,Boric acid
+pan_name_unmatched_in_universe,Bromethalin
+pan_name_unmatched_in_universe,Bromophos-ethyl
+pan_name_unmatched_in_universe,Bromoxynil
+pan_name_unmatched_in_universe,Bromoxynil butyrate
+pan_name_unmatched_in_universe,Bromoxynil heptanoate
+pan_name_unmatched_in_universe,Bromoxynil octanoate
+pan_name_unmatched_in_universe,Bromoxynil-potassium
+pan_name_unmatched_in_universe,Butocarboxim
+pan_name_unmatched_in_universe,Butoxycarboxim
+pan_name_unmatched_in_universe,Cadusafos
+pan_name_unmatched_in_universe,Calcium phosphide
+pan_name_unmatched_in_universe,Carbetamide
+pan_name_unmatched_in_universe,Chlorethoxyphos
+pan_name_unmatched_in_universe,Chlorine dioxide
+pan_name_unmatched_in_universe,Chlormephos
+pan_name_unmatched_in_universe,Chloroform
+pan_name_unmatched_in_universe,Chlorophacinone
+pan_name_unmatched_in_universe,Chlorophene; 2-benzyl-
+pan_name_unmatched_in_universe,Chloropicrin
+pan_name_unmatched_in_universe,Chlorotoluron
+pan_name_unmatched_in_universe,Cholecalciferol
+pan_name_unmatched_in_universe,Climbazole
+pan_name_unmatched_in_universe,Coumaphos
+pan_name_unmatched_in_universe,Creosote
+pan_name_unmatched_in_universe,Cyanazine
+pan_name_unmatched_in_universe,Cyhalothrin
+pan_name_unmatched_in_universe,"Cyhalothrin, gamma"
+pan_name_unmatched_in_universe,Cyhexatin
+pan_name_unmatched_in_universe,Cyprodinil
+pan_name_unmatched_in_universe,Daminozide
+pan_name_unmatched_in_universe,Demeton-methyl
+pan_name_unmatched_in_universe,Demeton-S-methyl
+pan_name_unmatched_in_universe,Dichlobenil
+pan_name_unmatched_in_universe,Dichlorprop
+pan_name_unmatched_in_universe,Difenacoum
+pan_name_unmatched_in_universe,Difethialone
+pan_name_unmatched_in_universe,Dimoxystrobin
+pan_name_unmatched_in_universe,Dinoterb
+pan_name_unmatched_in_universe,Diphacinone
+pan_name_unmatched_in_universe,Diquat dibromide
+pan_name_unmatched_in_universe,Diquat dichloride
+pan_name_unmatched_in_universe,E-Phosphamidon
+pan_name_unmatched_in_universe,Epichlorohydrin
+pan_name_unmatched_in_universe,Ergocalciferol
+pan_name_unmatched_in_universe,Esfenvalerate
+pan_name_unmatched_in_universe,Ethiofencarb
+pan_name_unmatched_in_universe,Ethirimol
+pan_name_unmatched_in_universe,Ethoprophos; Ethoprop
+pan_name_unmatched_in_universe,Ethylene oxide
+pan_name_unmatched_in_universe,Ethylene thiourea
+pan_name_unmatched_in_universe,Famphur
+pan_name_unmatched_in_universe,Fenamiphos
+pan_name_unmatched_in_universe,Fenbuconazole
+pan_name_unmatched_in_universe,Fenbutatin-oxide
+pan_name_unmatched_in_universe,Fenchlorazole-ethyl
+pan_name_unmatched_in_universe,Fenhexamid
+pan_name_unmatched_in_universe,Fenoxaprop-P
+pan_name_unmatched_in_universe,Fenoxycarb
+pan_name_unmatched_in_universe,Fluazifop-butyl
+pan_name_unmatched_in_universe,Fluazinam
+pan_name_unmatched_in_universe,Fluazolate
+pan_name_unmatched_in_universe,Flucythrinate
+pan_name_unmatched_in_universe,Flumetralin
+pan_name_unmatched_in_universe,Fluoroacetamide
+pan_name_unmatched_in_universe,Flusulfamide
+pan_name_unmatched_in_universe,Folpet
+pan_name_unmatched_in_universe,Formaldehyde
+pan_name_unmatched_in_universe,Formetanate
+pan_name_unmatched_in_universe,Formetanate
+pan_name_unmatched_in_universe,Fosthiazate
+pan_name_unmatched_in_universe,Furathiocarb
+pan_name_unmatched_in_universe,Furfural
+pan_name_unmatched_in_universe,Furilazole
+pan_name_unmatched_in_universe,Glyphosate
+pan_name_unmatched_in_universe,Guazatine
+pan_name_unmatched_in_universe,Halfenprox
+pan_name_unmatched_in_universe,Haloxyfop-methyl
+pan_name_unmatched_in_universe,Heptenophos
+pan_name_unmatched_in_universe,hexachlorobenzene  /
+pan_name_unmatched_in_universe,Hexaflumuron
+pan_name_unmatched_in_universe,Hydrogen cyanide**
+pan_name_unmatched_in_universe,Imazalil
+pan_name_unmatched_in_universe,Imazalil sulfate
+pan_name_unmatched_in_universe,Ipconazole
+pan_name_unmatched_in_universe,Isazofos
+pan_name_unmatched_in_universe,Isoflucypram
+pan_name_unmatched_in_universe,Isoxaflutole
+pan_name_unmatched_in_universe,Isoxathion
+pan_name_unmatched_in_universe,Lactofen
+pan_name_unmatched_in_universe,Maneb
+pan_name_unmatched_in_universe,Mecarbam
+pan_name_unmatched_in_universe,Mecoprop; MCPP
+pan_name_unmatched_in_universe,Mepanipyrim
+pan_name_unmatched_in_universe,Metam-potassium
+pan_name_unmatched_in_universe,Metam-sodium
+pan_name_unmatched_in_universe,Methamidophos
+pan_name_unmatched_in_universe,Methidathion
+pan_name_unmatched_in_universe,Methiocarb
+pan_name_unmatched_in_universe,Methoxychlor
+pan_name_unmatched_in_universe,Molinate
+pan_name_unmatched_in_universe,MON 4660; AD 67
+pan_name_unmatched_in_universe,Naled
+pan_name_unmatched_in_universe,Noviflumuron
+pan_name_unmatched_in_universe,Omethoate
+pan_name_unmatched_in_universe,Oryzalin
+pan_name_unmatched_in_universe,Oxamyl
+pan_name_unmatched_in_universe,PCP; Pentachlorphenol
+pan_name_unmatched_in_universe,Phosphine
+pan_name_unmatched_in_universe,Pirimicarb
+pan_name_unmatched_in_universe,Potasan
+pan_name_unmatched_in_universe,Procymidone
+pan_name_unmatched_in_universe,Profoxydim
+pan_name_unmatched_in_universe,Propachlor
+pan_name_unmatched_in_universe,"Propylene oxide,"
+pan_name_unmatched_in_universe,Proquinazid
+pan_name_unmatched_in_universe,Prothiofos
+pan_name_unmatched_in_universe,Pyraclofos
+pan_name_unmatched_in_universe,Pyrazachlor
+pan_name_unmatched_in_universe,Pyrazophos
+pan_name_unmatched_in_universe,Pyrazoxon
+pan_name_unmatched_in_universe,"Pyridiphenthion,"
+pan_name_unmatched_in_universe,Pyrimidifen
+pan_name_unmatched_in_universe,Quinoclamine
+pan_name_unmatched_in_universe,Quinolin-8-ol; 8-
+pan_name_unmatched_in_universe,Quinoxyfen
+pan_name_unmatched_in_universe,Resmethrin
+pan_name_unmatched_in_universe,Rotenone
+pan_name_unmatched_in_universe,Silafluofen
+pan_name_unmatched_in_universe,Sodium fluoroacetate
+pan_name_unmatched_in_universe,Spirodiclofen
+pan_name_unmatched_in_universe,Strychnine
+pan_name_unmatched_in_universe,Sulfluramid
+pan_name_unmatched_in_universe,Sulfotep
+pan_name_unmatched_in_universe,Tau-fluvalinate
+pan_name_unmatched_in_universe,TCMTB
+pan_name_unmatched_in_universe,Tebupirimifos
+pan_name_unmatched_in_universe,Tefluthrin
+pan_name_unmatched_in_universe,Tepraloxydim
+pan_name_unmatched_in_universe,Terbufos
+pan_name_unmatched_in_universe,Terrazole; Etridiazole
+pan_name_unmatched_in_universe,Tetrachlorvinphos
+pan_name_unmatched_in_universe,Tetramethrin
+pan_name_unmatched_in_universe,Thiabendazole
+pan_name_unmatched_in_universe,Thiofanox
+pan_name_unmatched_in_universe,Thiourea
+pan_name_unmatched_in_universe,Tolylfluanid
+pan_name_unmatched_in_universe,Tralomethrin
+pan_name_unmatched_in_universe,Triadimenol
+pan_name_unmatched_in_universe,"Tribufos, Tribuphos"
+pan_name_unmatched_in_universe,Trichloroacetic acid
+pan_name_unmatched_in_universe,Triflusulfuron-methyl
+pan_name_unmatched_in_universe,Vinclozolin
+pan_name_unmatched_in_universe,XMC
+pan_name_unmatched_in_universe,Z-Phosphamidon
+pan_name_unmatched_in_universe,zeta-Cypermethrin

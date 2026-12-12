@@ -19,3 +19,10 @@ names that still match nothing are written to `outputs/pan_comparison.csv` and r
 row numbering (last row 358, 349 rows read, 97.5%) is the completeness check; the Phase 2 plan's 5% rule is met. Salts of
 glyphosate are not mapped to PAN's "Glyphosate" (one name, three universe keys); it meets none of criteria 1 to 7 and is
 reported as unmatched.
+
+## DEV-3 (12 December 2026): Fig. 2 shows actives by criterion and status, not by use group
+
+Results seen: yes. The analysis plan lists "count of actives meeting criteria by use group and status". Use group is known
+only for actives in the study 24 census; most banned actives are not in it, so a use-group axis would put most of the figure
+in "not in census". Fig. 2 instead shows the count of actives meeting each criterion, stacked by status group; Table 2 keeps
+the use group for registered actives. No rule or count changes.
