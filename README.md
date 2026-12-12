@@ -1,9 +1,8 @@
-# Highly hazardous pesticides in India's register against FAO/WHO criteria: a baseline for Global Biodiversity Framework Target 7
+# Highly hazardous pesticides in India's pesticide register: a census against the FAO/WHO criteria
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** protocol frozen 12 December 2026 (v0.1.0, doi 10.5281/zenodo.25123229). The analysis plan is released here before any outcome is analysed; that
-release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.
+**Status:** version 1.0.0 (12 December 2026) releases the code, classification tables, consumption shares and deviations log. The analysis plan was registered before the classification as version 0.1.0 (doi 10.5281/zenodo.25123229). Deviations (DEV-1 to DEV-4) are in `docs/DEVIATIONS.md`.
 
 ## Data
 
@@ -16,7 +15,8 @@ Only code and aggregate outputs are kept here.
 |---|---|
 | `docs/` | Analysis plan and data notes |
 | `src/` | Analysis code |
-| `outputs/` | Aggregate results tables (no unit-level data) |
+| `outputs/` | Aggregate results: classification, status, consumption shares, PAN comparison, tables, figures, supplementary workbook |
+| `data/` | Study 24 and 25 inputs (hashed), curated matches and aliases, convention lists, source register |
 | `tests/` | Checks of the data build and of the results |
 
 ## Licence
@@ -25,4 +25,4 @@ Code: MIT (`LICENSE`). Derived aggregate outputs: CC BY 4.0 (`LICENSE-DATA`).
 
 ## Citation
 
-See `CITATION.cff`. The DOI is added at the first release.
+See `CITATION.cff`. The concept DOI 10.5281/zenodo.25123228 resolves to the latest version.

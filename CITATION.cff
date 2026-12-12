@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
-title: "Highly hazardous pesticides in India's register against FAO/WHO criteria: a baseline for Global Biodiversity Framework Target 7"
+title: "Highly hazardous pesticides in India's pesticide register: a census against the FAO/WHO criteria"
 type: software
-version: "0.1.0"
+version: "1.0.0"
 doi: "10.5281/zenodo.25123229"
 authors:
   - family-names: "Siddalingaiah"
