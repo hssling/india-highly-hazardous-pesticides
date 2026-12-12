@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, its outputs or its analysis plan, please cite it as below."
+title: "Highly hazardous pesticides in India's register against FAO/WHO criteria: a baseline for Global Biodiversity Framework Target 7"
+type: software
+version: "0.0.0"
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
+    affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+  - family-names: "Masali"
+    given-names: "Preethi Ashok"
+    orcid: "https://orcid.org/0009-0009-8996-0027"
+    affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+license: MIT
+repository-code: "https://github.com/hssling/india-highly-hazardous-pesticides"
+keywords:
+  - "highly hazardous pesticides"
+  - "FAO/WHO criteria"
+  - "pesticide regulation"
+  - "Global Biodiversity Framework"
+  - "One Health"
+  - "India"

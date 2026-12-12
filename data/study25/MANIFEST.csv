@@ -1,0 +1,4 @@
+file,sha256,tag
+pesticide_hazard.csv,1ff10212b59ce53f5767e4dd2e9ef367dbc9243d75b0384fa166ec4658ef20f4,v1.0.0
+pesticide_source_matches.csv,b2ae6c473493c622f3d81c8cc545e4330886d2412a228b8c2f270c97216ef337,v1.0.0
+pesticide_ids.csv,a955bc426ec3068b27199455dba5c1e04a0ebcc8329ec6c69ec20c1d8c9c533a,v1.0.0
